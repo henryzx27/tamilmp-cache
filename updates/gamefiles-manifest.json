@@ -1,0 +1,3182 @@
+{
+  "schemaVersion": 2,
+  "version": "2.0.0",
+  "minRequiredVersion": "2.0.0",
+  "mandatory": true,
+  "generatedAt": "2026-12-13T14:27:07.282Z",
+  "releaseNotes": "v2.0.0: File-by-file delta updater, Tombol Analog V5 touch controls, Anti-Crash & FPS pack, and 128 MB stream.ini stability upgrade.",
+  "baseUrl": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.0.0/",
+  "totalFiles": 395,
+  "totalBytes": 1455941671,
+  "preserveUserFiles": [
+    "SAMP/settings.ini",
+    "settings.ini",
+    "gta_sa.set",
+    "gtasatelem.set",
+    "svconfig.ini",
+    "samp_log.txt",
+    "svlog.txt"
+  ],
+  "files": [
+    {
+      "path": "Adjustable.cfg",
+      "size": 154,
+      "sha256": "7e5246709aeb2645b7504a1bfdeaee52f44ffe1b76f3f256628e88d2089c0621",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0001_Adjustable.cfg"
+    },
+    {
+      "path": "anim/anim.img",
+      "size": 10942464,
+      "sha256": "bdde1f918fb12e4b4b9e46927f8a0281b6d80b85551b716e74cca68c6c9138ae",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0002_anim.img"
+    },
+    {
+      "path": "anim/cuts.img",
+      "size": 16029696,
+      "sha256": "2c14266a47364899b654c224571773483b1127e878ca49a86662af59ee3edc3c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0003_cuts.img"
+    },
+    {
+      "path": "anim/ped.ifp",
+      "size": 1433248,
+      "sha256": "f7483f49080a0f833dc73ef09aa2224f99a9e90757fa5c2b7db5505cbef33eac",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0004_ped.ifp"
+    },
+    {
+      "path": "audio/CONFIG/AudioEventHistory.txt",
+      "size": 114056,
+      "sha256": "bdc80c1cb520ae10c7952af4d402e0a3802901eb724f44e9de6007fc8b810dc0",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0005_AudioEventHistory.txt"
+    },
+    {
+      "path": "audio/CONFIG/BankLkup.dat",
+      "size": 8520,
+      "sha256": "b89a66ddef4e5da74c4c13abb38a9aa7985397bee45b00e080da89f07a1eee50",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0006_BankLkup.dat"
+    },
+    {
+      "path": "audio/CONFIG/BankSlot.dat",
+      "size": 216902,
+      "sha256": "aa7035f9c914cd3b73f9535b2794a10febeebfbcdb166d340d875093eab71e72",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0007_BankSlot.dat"
+    },
+    {
+      "path": "audio/CONFIG/EventVol.dat",
+      "size": 45402,
+      "sha256": "ad8bab3deff68a93787566dab34b33d37876ba9e15308386e2166837024059a8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0008_EventVol.dat"
+    },
+    {
+      "path": "audio/CONFIG/PakFiles.dat",
+      "size": 468,
+      "sha256": "36bc8f4814d4ef4dc3b7c43ae5c26f0de1feeda1bc15cdf2250456d2927bc57c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0009_PakFiles.dat"
+    },
+    {
+      "path": "audio/CONFIG/SOUNDINF.DAT",
+      "size": 746760,
+      "sha256": "639b880be8c20dd35b2a8702f2ec466946cf8ed44b8f3fd0a74fb8342af16d99",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0010_SOUNDINF.DAT"
+    },
+    {
+      "path": "audio/CONFIG/StrmPaks.dat",
+      "size": 272,
+      "sha256": "03e32ee0efb3505d0cea13952370d24a417799b085946087c851060d4120dea0",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0011_StrmPaks.dat"
+    },
+    {
+      "path": "audio/CONFIG/TrakLkup.dat",
+      "size": 23064,
+      "sha256": "adf22fcdfe798c7ad59f1b8fbf6a71574fbf06f1ca39a074ad2b3163c341c0d9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0012_TrakLkup.dat"
+    },
+    {
+      "path": "audio/CONFIG/TRKHEAD.DAT",
+      "size": 15506696,
+      "sha256": "6474abc1c02ed8647caca1c107e0d067cce2715021f9420c009c0f763ad1c0e4",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0013_TRKHEAD.DAT"
+    },
+    {
+      "path": "audio/SFX/FEET.osw",
+      "size": 138118,
+      "sha256": "d43473f63e8379f65be9eb9f43ca3218bfd7cc1769041f0a417b25da3f332336",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0014_FEET.osw"
+    },
+    {
+      "path": "audio/SFX/FEET.osw.idx",
+      "size": 1220,
+      "sha256": "13debe852688a01ff4e2f789f939747922e19ae59c59287b4f601095669e20d6",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0015_FEET.osw.idx"
+    },
+    {
+      "path": "audio/SFX/GENRL.osw",
+      "size": 9362373,
+      "sha256": "3d469654805f1c457bdcdd8025f4e8840b3d6674503be53709484d8680544328",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0016_GENRL.osw"
+    },
+    {
+      "path": "audio/SFX/GENRL.osw.idx",
+      "size": 20868,
+      "sha256": "dbdf66a159e3a4d855cbc1ca56df5e575025cb6b928ff04448c37f2f70df2c9a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0017_GENRL.osw.idx"
+    },
+    {
+      "path": "audio/SFX/PAIN_A.osw",
+      "size": 3247335,
+      "sha256": "b6e917e21c007e394b76b0d1f7121b5f1c6f397073de3554b8b56599104816e1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0018_PAIN_A.osw"
+    },
+    {
+      "path": "audio/SFX/PAIN_A.osw.idx",
+      "size": 12836,
+      "sha256": "6f64edb08e2a7e0895a70a2467d6e848e2cffcb189adaf2d74a014189060ea43",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0019_PAIN_A.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/AA.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0020_AA.osw"
+    },
+    {
+      "path": "audio/STREAMS/AA.osw.idx",
+      "size": 1522,
+      "sha256": "0971a591a39cc7aa2ee6071e1a87b3571e708fc0446ec083068a075c9f396466",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0021_AA.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/ADVERTS.osw",
+      "size": 3516982,
+      "sha256": "ca963094f2b6d8600e3a7ad5c1cb82794c739615f9dfd0e1518966406a5d8aab",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0022_ADVERTS.osw"
+    },
+    {
+      "path": "audio/STREAMS/ADVERTS.osw.idx",
+      "size": 1591,
+      "sha256": "d2cdf4c804cef5f74f9548b8bb2cf5cd72a7b86665d8b2e493882e50bb3cb998",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0023_ADVERTS.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/AMBIENCE.osw",
+      "size": 22719112,
+      "sha256": "fbe8d0c10cf5af252496e2a5729efae6e0afe37004d5905d872cf6dcc83fe272",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0024_AMBIENCE.osw"
+    },
+    {
+      "path": "audio/STREAMS/AMBIENCE.osw.idx",
+      "size": 924,
+      "sha256": "d763e98e94b87349f748e02943a02eff06b8daac448b5da6f09b0f09db9c4e83",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0025_AMBIENCE.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/BEATS.osw",
+      "size": 9415375,
+      "sha256": "fcc146dddf929869ae0d40bdb21d8b5463689a6f8b9c432dd028d907c9f432b2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0026_BEATS.osw"
+    },
+    {
+      "path": "audio/STREAMS/BEATS.osw.idx",
+      "size": 234,
+      "sha256": "1d3e87031cbaf9c1d7be0a33265d548ec39d4a3e8840ed8c6bdeea4e3b734c09",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0027_BEATS.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/CH.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0028_CH.osw"
+    },
+    {
+      "path": "audio/STREAMS/CH.osw.idx",
+      "size": 2994,
+      "sha256": "9dcf1445dcd6145aeab790d5eeff737b7f085dde07e42091d6bf523b197e123c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0029_CH.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/CO.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0030_CO.osw"
+    },
+    {
+      "path": "audio/STREAMS/CO.osw.idx",
+      "size": 3569,
+      "sha256": "c057f5a0eb6df6dec863e25561995cfb69afd1dfddd92c608f720254ca60a4c8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0031_CO.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/CR.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0032_CR.osw"
+    },
+    {
+      "path": "audio/STREAMS/CR.osw.idx",
+      "size": 3592,
+      "sha256": "b6a7ef38f6aee88eb60c2d0500be46f7e8cac38b72c738071404640854f98485",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0033_CR.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/CUTSCENE.osw",
+      "size": 301175,
+      "sha256": "0fcbd6cb6aea4f51eddb8b9213ccd5cc9445422d4d4eeedb9c457b2bdc1d13a1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0034_CUTSCENE.osw"
+    },
+    {
+      "path": "audio/STREAMS/CUTSCENE.osw.idx",
+      "size": 3247,
+      "sha256": "e7baeb71062f2e1c90e1f7c010d5106b616e59efb876b7524a31f6ca740b75ca",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0035_CUTSCENE.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/DS.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0036_DS.osw"
+    },
+    {
+      "path": "audio/STREAMS/DS.osw.idx",
+      "size": 4121,
+      "sha256": "abe5af8acca600fc6ec041e35ccd1a3735ddaf78906667dab39a5542d12dee41",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0037_DS.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/HC.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0038_HC.osw"
+    },
+    {
+      "path": "audio/STREAMS/HC.osw.idx",
+      "size": 2649,
+      "sha256": "baf0fc96a4818b1499969853fb144c7a4ef2f1dfe171a7bd2559dffc2c7c15a9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0039_HC.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/MH.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0040_MH.osw"
+    },
+    {
+      "path": "audio/STREAMS/MH.osw.idx",
+      "size": 3500,
+      "sha256": "6796adf0a3d204e85951924ba5792297acf8f67f2ce03cb66d3303b230b0d3ad",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0041_MH.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/MR.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0042_MR.osw"
+    },
+    {
+      "path": "audio/STREAMS/MR.osw.idx",
+      "size": 3385,
+      "sha256": "7c789c2faaf83ec6ae0fb281955926103a085cba02c349291e36d8dc1d6fe046",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0043_MR.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/NJ.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0044_NJ.osw"
+    },
+    {
+      "path": "audio/STREAMS/NJ.osw.idx",
+      "size": 2994,
+      "sha256": "980e1a5145799c5bad42635c5b934562e0acb7e1146b79071734eaed48b711f0",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0045_NJ.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/RE.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0046_RE.osw"
+    },
+    {
+      "path": "audio/STREAMS/RE.osw.idx",
+      "size": 3707,
+      "sha256": "292c0a3fb991236d2c951eb40c93136ea61641c1cab3f72a810eaf0a39cd233b",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0047_RE.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/RG.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0048_RG.osw"
+    },
+    {
+      "path": "audio/STREAMS/RG.osw.idx",
+      "size": 3914,
+      "sha256": "9d3e8370bb96c11927ad4785af68ebbae7bbee64ef213852655a0430424c1314",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0049_RG.osw.idx"
+    },
+    {
+      "path": "audio/STREAMS/TK.osw",
+      "size": 15462,
+      "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0050_TK.osw"
+    },
+    {
+      "path": "audio/STREAMS/TK.osw.idx",
+      "size": 2327,
+      "sha256": "db3f6081c7d8c605e34b3daa7f7033f0efb335a0fc478944a7ba1b599c545926",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0051_TK.osw.idx"
+    },
+    {
+      "path": "CINFO.BIN",
+      "size": 634084,
+      "sha256": "f6a82d480445f88abb376362ea7314bdb55af52893679967d2c90bd588535528",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0052_CINFO.BIN"
+    },
+    {
+      "path": "cleo/Anti-Stunshot.csa",
+      "size": 60,
+      "sha256": "fdebf0213a7ee779f3bc77180ec6752917106c52b00b306d7fbe6dc757ed7db9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0053_Anti-Stunshot.csa"
+    },
+    {
+      "path": "cleo/FixLagRamai.csa",
+      "size": 123320,
+      "sha256": "a5a0ba104cf907880bd413ad944a327f4a98823c5aedb70ce49cc650b4a76990",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0054_FixLagRamai.csa"
+    },
+    {
+      "path": "cleo/FPSNotingLag.csa",
+      "size": 17708,
+      "sha256": "17b1896a504807b641f3f29b97af29346dfd525343da69efebf0ed09254e7c81",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0055_FPSNotingLag.csa"
+    },
+    {
+      "path": "cleo/LagDiMobil.csa",
+      "size": 17708,
+      "sha256": "17b1896a504807b641f3f29b97af29346dfd525343da69efebf0ed09254e7c81",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0056_LagDiMobil.csa"
+    },
+    {
+      "path": "cleo/MengurangiFC.csa",
+      "size": 17708,
+      "sha256": "17b1896a504807b641f3f29b97af29346dfd525343da69efebf0ed09254e7c81",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0057_MengurangiFC.csa"
+    },
+    {
+      "path": "cleo/OptimizeFPS.csa",
+      "size": 17708,
+      "sha256": "17b1896a504807b641f3f29b97af29346dfd525343da69efebf0ed09254e7c81",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0058_OptimizeFPS.csa"
+    },
+    {
+      "path": "cleo/OptimizLag.csa",
+      "size": 17708,
+      "sha256": "17b1896a504807b641f3f29b97af29346dfd525343da69efebf0ed09254e7c81",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0059_OptimizLag.csa"
+    },
+    {
+      "path": "cleo/Remove-StunShoot.csa",
+      "size": 60,
+      "sha256": "fdebf0213a7ee779f3bc77180ec6752917106c52b00b306d7fbe6dc757ed7db9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0060_Remove-StunShoot.csa"
+    },
+    {
+      "path": "data/360Default1280x720.cfg",
+      "size": 10898,
+      "sha256": "b26d40d280bf93dc685668b099c303b2a0700dd9f0460307d5643cbad70c6ca6",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0061_360Default1280x720.cfg"
+    },
+    {
+      "path": "data/360Default960x720.cfg",
+      "size": 10888,
+      "sha256": "142128a657affbbe4dabbc2c992c58890cb8fa5157e72d95fbbe50c3194011fd",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0062_360Default960x720.cfg"
+    },
+    {
+      "path": "data/animgrp.dat",
+      "size": 3096,
+      "sha256": "012b10d891840c48e0f282fdef7700673a12fe6c568a7ac9127c21095808aef8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0063_animgrp.dat"
+    },
+    {
+      "path": "data/ar_stats.dat",
+      "size": 3593,
+      "sha256": "3f8a184d088dc25e166ff0bb067286b5dcac2398de21d3bb4e00b43956d31d25",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0064_ar_stats.dat"
+    },
+    {
+      "path": "data/carcols.dat",
+      "size": 15361,
+      "sha256": "4d43183de25aeb1b02ceb370883ac4ea8bbd3fc3fb9167418f8fbfd005ea7219",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0065_carcols.dat"
+    },
+    {
+      "path": "data/cargrp.dat",
+      "size": 3909,
+      "sha256": "196dc47c03225969aa95a0ef1e2a53bdbcf197223905a495fb96bf9ca08e8d01",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0066_cargrp.dat"
+    },
+    {
+      "path": "data/carmods.dat",
+      "size": 8763,
+      "sha256": "674cd3e5e0f5393bbe5323b053efb57e9b3c67d37694a911ff065d7a7f1967f2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0067_carmods.dat"
+    },
+    {
+      "path": "data/clothes.dat",
+      "size": 5317,
+      "sha256": "5fff15c81a5f8c32f4d3dff22ad6748c9b8c0a45af7b9f67e22fb2b9ae05c593",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0068_clothes.dat"
+    },
+    {
+      "path": "data/colorcycle.dat",
+      "size": 14000,
+      "sha256": "6f83ae5a540c8845a7ceb693f23af50f95f56fd61c6ae84190793f08071b5b42",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0069_colorcycle.dat"
+    },
+    {
+      "path": "data/Decision/Allowed/Cop.ped",
+      "size": 4908,
+      "sha256": "d91e13fb6aaf0be786e32fd37a68cf0425cef9fbc23742222d31d1ff312a8150",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0070_Cop.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/Fireman.ped",
+      "size": 4435,
+      "sha256": "cb9a75b87d6960e51a12a4d896f099e5ed1576d76d7946a0570f10e98872de54",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0071_Fireman.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/GangMbr.ped",
+      "size": 6194,
+      "sha256": "c2653aba07c5c04017b44797cc4f1d2899da9e4d36ac6420ca22b5600172f57d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0072_GangMbr.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/Indoors.ped",
+      "size": 2809,
+      "sha256": "53dc5665a42bd47d9dc8be8d7a2440b5722b10940186c000235213cb8c1d8fe1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0073_Indoors.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/m_empty.ped",
+      "size": 982,
+      "sha256": "df0e18f0148152c98132381927b617140fc6e8967a68085cc630cbe734e0c9b5",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0074_m_empty.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/m_norm.ped",
+      "size": 4142,
+      "sha256": "fa99612c55e6b8ffc76170fc56567f57a7153f47173c1b2a065d4ef4b8299bfe",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0075_m_norm.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/m_plyr.ped",
+      "size": 2000,
+      "sha256": "261b87d08b49ce72c3f9d02201bae15889f2a9ff65798e704fcf53098fbd304e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0076_m_plyr.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/m_steal.ped",
+      "size": 3663,
+      "sha256": "635372cb7c36134f4bfdd1ae343763ad3d814db7b19fef7eb34a2ca48ed48ec4",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0077_m_steal.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/m_tough.ped",
+      "size": 3980,
+      "sha256": "99129a3281653e428cea13b6fb626d21bed6381849f92e11b5638f1f3c23687d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0078_m_tough.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/m_weak.ped",
+      "size": 4062,
+      "sha256": "5e97f56b79986532d76d401a1929c1c3879bcae6377face62f0ed9976b28a6d6",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0079_m_weak.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/MISSION.grp",
+      "size": 2758,
+      "sha256": "1a97a3018d9a852b699beb1904af4ae8ed1b7aab5fe1742e59917fb29eda2af6",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0080_MISSION.grp"
+    },
+    {
+      "path": "data/Decision/Allowed/R_Norm.ped",
+      "size": 6450,
+      "sha256": "33175de3da4445186551bf2aeadacd4f706879cbbe47411c73fd228d41fdb30c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0081_R_Norm.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/R_Tough.ped",
+      "size": 6378,
+      "sha256": "fd8d95ea1b3915983380eb48efa124883fecd5069157c8673d0a111e7ecdb1c9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0082_R_Tough.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/R_Weak.ped",
+      "size": 6289,
+      "sha256": "41f15594c0c639475f904b3ee09474f8ceac9f504345f421cf6f740f8287e60d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0083_R_Weak.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/RANDOM.grp",
+      "size": 4623,
+      "sha256": "d4848b45f3fa6b8c9fb15b4bee0c7ee8b42a1a8ccc9e6bdfa01f1d5ab0522265",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0084_RANDOM.grp"
+    },
+    {
+      "path": "data/Decision/Allowed/RANDOM.ped",
+      "size": 4142,
+      "sha256": "fa99612c55e6b8ffc76170fc56567f57a7153f47173c1b2a065d4ef4b8299bfe",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0085_RANDOM.ped"
+    },
+    {
+      "path": "data/Decision/Allowed/RANDOM2.grp",
+      "size": 4623,
+      "sha256": "4a3f855271adb3dc41a91a7595281fd534d64768596195037ccd1cd01318352a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0086_RANDOM2.grp"
+    },
+    {
+      "path": "data/Decision/PedEvent.txt",
+      "size": 1298,
+      "sha256": "c61a077262a419b15a14961341144a96795f45d49014deb6fa98aa0e180400be",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0087_PedEvent.txt"
+    },
+    {
+      "path": "data/default.dat",
+      "size": 577,
+      "sha256": "3abbdd89a94c73c93efa95b1657e339ba25f51e84787ff63e5b5c443951fecab",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0088_default.dat"
+    },
+    {
+      "path": "data/default.ide",
+      "size": 4679,
+      "sha256": "3aea4d74891f77602e1e7e32e3dfd6716fcccf257e87f7ab43c57f64339ff8c2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0089_default.ide"
+    },
+    {
+      "path": "data/fix☆Fc☆.dat",
+      "size": 123320,
+      "sha256": "a5a0ba104cf907880bd413ad944a327f4a98823c5aedb70ce49cc650b4a76990",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0090_fix_Fc_.dat"
+    },
+    {
+      "path": "data/fixLagRockstarMobile.dat",
+      "size": 123320,
+      "sha256": "a5a0ba104cf907880bd413ad944a327f4a98823c5aedb70ce49cc650b4a76990",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0091_fixLagRockstarMobile.dat"
+    },
+    {
+      "path": "data/fonts.dat",
+      "size": 3576,
+      "sha256": "173185446d11a5490ecb80ba67d37995eaf11ab8a3f465b6bfd1fcdbc1aeae69",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0092_fonts.dat"
+    },
+    {
+      "path": "data/furnitur.dat",
+      "size": 16480,
+      "sha256": "d7184e6ced806097582e38605f7f860e0070d05e8a2bdb84d6d6b0df8a92791a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0093_furnitur.dat"
+    },
+    {
+      "path": "data/gridref.dat",
+      "size": 1498,
+      "sha256": "62108eed8a03f4e61f16f83f750e54cbb894660a5c2ad104a086919dfbe13188",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0094_gridref.dat"
+    },
+    {
+      "path": "data/gta.dat",
+      "size": 3776,
+      "sha256": "391881940700b84d9d4a263374a9543e04ec816f3f76f54fdbcabe533f094c01",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0095_gta.dat"
+    },
+    {
+      "path": "data/handling.cfg",
+      "size": 64532,
+      "sha256": "1309562b6cc6fb0c9983190383e62ded03d033f42eb1bf8f6b858cb93073e22f",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0096_handling.cfg"
+    },
+    {
+      "path": "data/info.zon",
+      "size": 28139,
+      "sha256": "9396cf9b7bec5a797fa4614ee7ab578d910ed5cdd9d475adfb35801612ec8058",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0097_info.zon"
+    },
+    {
+      "path": "data/map.zon",
+      "size": 436,
+      "sha256": "4f78672e3ee70a1f5e09cd9acebe23f0597a39e275bf493a1f1c29ccfd268775",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0098_map.zon"
+    },
+    {
+      "path": "data/maps/Audiozon.ipl",
+      "size": 10802,
+      "sha256": "43c552f2da0491b476778edaa6f233076fa6c35cf31773d30e9033b450c8d421",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0099_Audiozon.ipl"
+    },
+    {
+      "path": "data/maps/country/countn2.ide",
+      "size": 35439,
+      "sha256": "b10daef34bdaeda8141ab755fb71069c44a7a5ae645f2d8c96891d23d7d8acde",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0100_countn2.ide"
+    },
+    {
+      "path": "data/maps/country/countn2.ipl",
+      "size": 41665,
+      "sha256": "3afc8a78a31cb41299136687debcf69740cf8bd965bbd17762ecbe9345bef9ab",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0101_countn2.ipl"
+    },
+    {
+      "path": "data/maps/country/countrye.ide",
+      "size": 34529,
+      "sha256": "db23cd3a79c6f069fff6f25fec644fc52af84c277cbd4b5917a3199317773fad",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0102_countrye.ide"
+    },
+    {
+      "path": "data/maps/country/countrye.ipl",
+      "size": 49301,
+      "sha256": "d611734b0e0260870c9a46d33121650ca306a35f7b152bee27ff97a422ae4748",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0103_countrye.ipl"
+    },
+    {
+      "path": "data/maps/country/countryN.ide",
+      "size": 11308,
+      "sha256": "0e29f8d6ef0294e3e430109a0fcb27fff783de16b8877d81370ad348ba1397ff",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0104_countryN.ide"
+    },
+    {
+      "path": "data/maps/country/countryN.ipl",
+      "size": 14407,
+      "sha256": "b5367cea8b049e11c1069b1a0bde8435ebc36a1f589fa36624a81f373ab6bbde",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0105_countryN.ipl"
+    },
+    {
+      "path": "data/maps/country/countryS.ide",
+      "size": 18450,
+      "sha256": "5180fe4fce5401a86d9060fd1f375ab145af799cdf1e4eb0f5e7433563b4146f",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0106_countryS.ide"
+    },
+    {
+      "path": "data/maps/country/countryS.ipl",
+      "size": 33835,
+      "sha256": "4237ab09567168a36564f55217c26c637460d6df9c2326180f7cab7d366afed1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0107_countryS.ipl"
+    },
+    {
+      "path": "data/maps/country/countryW.ide",
+      "size": 19704,
+      "sha256": "92f33d1807a2f2c6a4c3cd96fea229d8c15ec17bae35aca320034ddf9364e760",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0108_countryW.ide"
+    },
+    {
+      "path": "data/maps/country/countryw.ipl",
+      "size": 35057,
+      "sha256": "fe7b91f9136f931dd1b295b594cac1248883143c7dcfc5a2d298c6ab9f020008",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0109_countryw.ipl"
+    },
+    {
+      "path": "data/maps/country/counxref.ide",
+      "size": 8494,
+      "sha256": "1f9dff83201ff049a15fe8d1e3a9839c5845eb98ecc2502708b3a99223ed947c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0110_counxref.ide"
+    },
+    {
+      "path": "data/maps/cull.ipl",
+      "size": 104318,
+      "sha256": "a75be13e83f5255e5cc013302b2233b7059499095b06acfe3f66d72f6fa8413e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0111_cull.ipl"
+    },
+    {
+      "path": "data/maps/generic/barriers.ide",
+      "size": 1437,
+      "sha256": "5b69700e5dd563e6b8b120f881e459cd7eb10550ecf5e8c1cd57b47577378223",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0112_barriers.ide"
+    },
+    {
+      "path": "data/maps/generic/dynamic.ide",
+      "size": 4611,
+      "sha256": "fdc45477f05b63bb4df3d65ea0bbb5c82fa3ad85cc799976266f7f7cebc6410a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0113_dynamic.ide"
+    },
+    {
+      "path": "data/maps/generic/dynamic2.ide",
+      "size": 10510,
+      "sha256": "c1b39abd83d0d2f3a2f30127528cd5b037daeec0001a6d39760bf25ce37026dc",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0114_dynamic2.ide"
+    },
+    {
+      "path": "data/maps/generic/multiobj.ide",
+      "size": 5020,
+      "sha256": "521445080cb80e11bd17576c70fca9023c69007581f65b78e437ae843e8f78f1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0115_multiobj.ide"
+    },
+    {
+      "path": "data/maps/generic/procobj.ide",
+      "size": 4755,
+      "sha256": "38b1b15e73891d130a85730d7ebfb0e3b649ff2ee5b8e414eccd68318b9246a0",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0116_procobj.ide"
+    },
+    {
+      "path": "data/maps/generic/vegepart.ide",
+      "size": 8062,
+      "sha256": "db7827eafd3499b0d738bac83e972776ee6cacb364a2181fc6f479242577eb3a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0117_vegepart.ide"
+    },
+    {
+      "path": "data/maps/interior/gen_int1.ide",
+      "size": 2747,
+      "sha256": "470d6c371015631075458870438953f1f581a5e3aadda6d6760bfb0cecd830a1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0118_gen_int1.ide"
+    },
+    {
+      "path": "data/maps/interior/gen_int1.ipl",
+      "size": 21074,
+      "sha256": "33129ba14fa76515909906c0dc2cb08f5aed921643c39814638ad9267ab0a614",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0119_gen_int1.ipl"
+    },
+    {
+      "path": "data/maps/interior/gen_int2.ide",
+      "size": 10941,
+      "sha256": "e1d8a2247ba9da1d242baeff95169b4982ef7289cff626692c25a2785e308544",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0120_gen_int2.ide"
+    },
+    {
+      "path": "data/maps/interior/gen_int2.ipl",
+      "size": 1683,
+      "sha256": "a779e8c280cad2fc2d8a0a107336a7ca8e87007c2d1db36f6c62c07eece1e799",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0121_gen_int2.ipl"
+    },
+    {
+      "path": "data/maps/interior/gen_int3.ide",
+      "size": 3252,
+      "sha256": "a0762a373a240c6278aeb624eadde85312e7f39ecf14891df07042972d0553aa",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0122_gen_int3.ide"
+    },
+    {
+      "path": "data/maps/interior/gen_int3.ipl",
+      "size": 2091,
+      "sha256": "eacf70fbd06fe19c9dc028f81eedbf582a2694db0a73d33b5f34ecd70e8b7afb",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0123_gen_int3.ipl"
+    },
+    {
+      "path": "data/maps/interior/gen_int4.ide",
+      "size": 2323,
+      "sha256": "50e9826c69e68258966068aa37f7185ef76776c276f61f1285bcbeda4d8c6e0e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0124_gen_int4.ide"
+    },
+    {
+      "path": "data/maps/interior/gen_int4.ipl",
+      "size": 1185,
+      "sha256": "5769ca2f39579ee0c43b31658e41b7af3264e4b54e76c70229a4b4fe5916e6e0",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0125_gen_int4.ipl"
+    },
+    {
+      "path": "data/maps/interior/gen_int5.ide",
+      "size": 4682,
+      "sha256": "88ba64416b2c8c430761790ff080ebf43077ba338188c94a78cee5e4f73d2d38",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0126_gen_int5.ide"
+    },
+    {
+      "path": "data/maps/interior/gen_int5.ipl",
+      "size": 2988,
+      "sha256": "192ba7b31a68ae86a9767d40f7b3918b5da70dbb4445dfe780ac135ae94221a1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0127_gen_int5.ipl"
+    },
+    {
+      "path": "data/maps/interior/gen_intb.ide",
+      "size": 5459,
+      "sha256": "bd694f4c11fb8ca6171d8e7e61a3b71ebdd3e7885667d8e77ae240dcf0c6ef6a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0128_gen_intb.ide"
+    },
+    {
+      "path": "data/maps/interior/gen_intb.ipl",
+      "size": 1626,
+      "sha256": "76facdeb795adfcd9642c3beaa0d931d90682d12630f2b7ef242b09c4ac14cbe",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0129_gen_intb.ipl"
+    },
+    {
+      "path": "data/maps/interior/int_cont.ide",
+      "size": 385,
+      "sha256": "715a381b2e4455594733639ef7a7a0fcde15c0f6d5ac6d8951705fe6e0eef7dd",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0130_int_cont.ide"
+    },
+    {
+      "path": "data/maps/interior/int_cont.ipl",
+      "size": 910,
+      "sha256": "01d68d96bfbfda67102141a9411ccb64499a8f7a50a641220ce7b22012a540a7",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0131_int_cont.ipl"
+    },
+    {
+      "path": "data/maps/interior/int_LA.ide",
+      "size": 6004,
+      "sha256": "369dcb928bdc5e6d8649b07df9b3cb895ba9a9dba805e94d6ff8201a9d633646",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0132_int_LA.ide"
+    },
+    {
+      "path": "data/maps/interior/int_LA.ipl",
+      "size": 1312,
+      "sha256": "6daed19fdfa6f325468668a00065999bef9a8e4fff03039e552b8f4533a74d2d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0133_int_LA.ipl"
+    },
+    {
+      "path": "data/maps/interior/int_SF.ide",
+      "size": 1260,
+      "sha256": "384d9de6e3a8ff1c4248fa11261863dee3748b3553f7722ed946a4d8aca2a806",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0134_int_SF.ide"
+    },
+    {
+      "path": "data/maps/interior/int_SF.ipl",
+      "size": 1334,
+      "sha256": "ae36a8df0e4c502af96c661a105b28a7e08cf8a71774d07fdc0b63a0ab924fe2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0135_int_SF.ipl"
+    },
+    {
+      "path": "data/maps/interior/int_veg.ide",
+      "size": 4684,
+      "sha256": "c3ad8ecb96b83f2c728ee62f61f4bdcb92dc9ba65f4d1c876704167c07ccef34",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0136_int_veg.ide"
+    },
+    {
+      "path": "data/maps/interior/int_veg.ipl",
+      "size": 5299,
+      "sha256": "115974e58e84ac9772806c8f16a2e322b8b7ce14198480e27f0505872e943f2d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0137_int_veg.ipl"
+    },
+    {
+      "path": "data/maps/interior/propext.ide",
+      "size": 2340,
+      "sha256": "07ff34faa2883f97fb1c538e45e92b7951463eeb8eba6d053432984f4e9abe99",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0138_propext.ide"
+    },
+    {
+      "path": "data/maps/interior/props.ide",
+      "size": 26326,
+      "sha256": "5ba09718a9c248f83b82d306efbe95b7be5b7f7cdce6b2b17d5a5a11aa0a6b3e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0139_props.ide"
+    },
+    {
+      "path": "data/maps/interior/props2.ide",
+      "size": 21174,
+      "sha256": "0e1f4ac0e3cd41af8d8ea83ea37473e91091c63bfdeff836bec40d9dacfbd5a6",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0140_props2.ide"
+    },
+    {
+      "path": "data/maps/interior/savehous.ide",
+      "size": 1724,
+      "sha256": "48d840b6e18dee698982158f70f30b3c0eb406286ae9e7e70744061c86abf19a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0141_savehous.ide"
+    },
+    {
+      "path": "data/maps/interior/savehous.ipl",
+      "size": 2959,
+      "sha256": "eb7b018ba03f934b14fa9ac11f7e151173e669d1c7f69a4d162c0a88a092ec38",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0142_savehous.ipl"
+    },
+    {
+      "path": "data/maps/interior/stadint.ide",
+      "size": 2851,
+      "sha256": "e2d66db082e7d439472e71ad995bde42b91a9a382eb53f6369e46c1179778307",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0143_stadint.ide"
+    },
+    {
+      "path": "data/maps/interior/stadint.ipl",
+      "size": 6299,
+      "sha256": "f0720fd785069839b9b28a87ce80ede2cf8d4beb58bb009bcd50195ee54a962a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0144_stadint.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAe.ide",
+      "size": 12249,
+      "sha256": "cc114af79b56e2cce26d61d5d8c68211c057d0dd7a61b32cd0ecc582853b22eb",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0145_LAe.ide"
+    },
+    {
+      "path": "data/maps/LA/LAe.ipl",
+      "size": 27328,
+      "sha256": "356c7c7812ae16de67ea816177e802500fc93024cda877d2d20dbd1a9f0f9596",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0146_LAe.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAe2.ide",
+      "size": 21907,
+      "sha256": "157059c2a0503a815ff98418be5fdb1e67f156986033ea538c69652613b286d5",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0147_LAe2.ide"
+    },
+    {
+      "path": "data/maps/LA/LAe2.ipl",
+      "size": 33651,
+      "sha256": "0e0b143e3fd217b41dc79cb390627eba2e8d508054d10bc14d38b499a1ddd818",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0148_LAe2.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAhills.ide",
+      "size": 10601,
+      "sha256": "2cb585a103cd40701c742beec319055b722f10f3f3558e60438b5325e490f2dd",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0149_LAhills.ide"
+    },
+    {
+      "path": "data/maps/LA/LAhills.ipl",
+      "size": 34506,
+      "sha256": "eadb547f99169093c1ba2596ec79a4574d178f1832066391cb37d08a04e831fb",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0150_LAhills.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAn.ide",
+      "size": 11107,
+      "sha256": "4b2d4cb5d602486382d306c4bf2c22e994142b3e9b27f1409ed7b6e480921bd6",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0151_LAn.ide"
+    },
+    {
+      "path": "data/maps/LA/LAn.ipl",
+      "size": 14264,
+      "sha256": "5552050a2a13f273569ac50f7a518a79eee5589b1c3858487b46c0baac7aee5c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0152_LAn.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAn2.ide",
+      "size": 9565,
+      "sha256": "d8d61f557ea211a2bc57a01d6634d6ef6bb3a46c6cbd94e9d4efb1bd8fa5d2ba",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0153_LAn2.ide"
+    },
+    {
+      "path": "data/maps/LA/LAn2.ipl",
+      "size": 13185,
+      "sha256": "aa255df62b7182d939deab0e49c08aa93fd920d6a80eb44587b01d30a09cffe9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0154_LAn2.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAs.ide",
+      "size": 12575,
+      "sha256": "c5873baebb10ea25d1c6067f4f83316af22109722efe1f88a0e4d21e3e834164",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0155_LAs.ide"
+    },
+    {
+      "path": "data/maps/LA/LAs.ipl",
+      "size": 22414,
+      "sha256": "70d0b22da567a271ed9658675378bdbc14adda507ba59f58a280375d98d0211a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0156_LAs.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAs2.ide",
+      "size": 12364,
+      "sha256": "79c6508be5ce34d9c29631ef4b5014db73c5fc46ca161ee9a37f6b40e867457f",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0157_LAs2.ide"
+    },
+    {
+      "path": "data/maps/LA/LAs2.ipl",
+      "size": 38441,
+      "sha256": "6028feed65f354037c7c32478d23da46b4f72d91b6d5cbf21600807d8895abeb",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0158_LAs2.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAw.ide",
+      "size": 9412,
+      "sha256": "f7a2b1cfcbf2785b41d9773c47d0235b0e636ea5dc53395a599649688ddbcc2e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0159_LAw.ide"
+    },
+    {
+      "path": "data/maps/LA/LAw.ipl",
+      "size": 15105,
+      "sha256": "00b70d30638e0054695d9628e299fcc778a0c6959ad28b252d3a4388aac4233a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0160_LAw.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAw2.ide",
+      "size": 11060,
+      "sha256": "a9c0b8a67b3d56157735a9f652c37e2a060104f4d05b6e099a7fb46a0766e1fa",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0161_LAw2.ide"
+    },
+    {
+      "path": "data/maps/LA/LAw2.ipl",
+      "size": 18232,
+      "sha256": "90dd7ed249acb2a5da8b1261f7ddd91d6c5bfc960599a09f4c0043c1dd2b7407",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0162_LAw2.ipl"
+    },
+    {
+      "path": "data/maps/LA/LaWn.ide",
+      "size": 13092,
+      "sha256": "3c5e12e83a8fb39c45961dcb02a183522b00166f87a8e97caccffb4298daf2da",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0163_LaWn.ide"
+    },
+    {
+      "path": "data/maps/LA/LaWn.ipl",
+      "size": 24330,
+      "sha256": "b34a1e49bf3b2b4569fdcf69e5f1525394ec49e6cdcc13d6ede7b99468272c94",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0164_LaWn.ipl"
+    },
+    {
+      "path": "data/maps/LA/LAxref.ide",
+      "size": 10477,
+      "sha256": "8d4f508d062fb0bbb7c9a5bc90c7070e833e4b5043097d457db763f504802745",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0165_LAxref.ide"
+    },
+    {
+      "path": "data/maps/leveldes/leveldes.ide",
+      "size": 360,
+      "sha256": "5c4cda0261a8302acd997679b3bbe604754423a7b0ce30707bfb81d7f1d569d4",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0166_leveldes.ide"
+    },
+    {
+      "path": "data/maps/leveldes/leveldes.ipl",
+      "size": 165,
+      "sha256": "a023d0150ceb2b0d571901ca1d22a2a1377337ac874d593a574eb7426bed65f2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0167_leveldes.ipl"
+    },
+    {
+      "path": "data/maps/leveldes/levelmap.ide",
+      "size": 3194,
+      "sha256": "c5d635c1ebd2fdd9f85c990dcf51e37f73ad8bc2e759dd5daa8ab13f45dad74d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0168_levelmap.ide"
+    },
+    {
+      "path": "data/maps/leveldes/levelmap.ipl",
+      "size": 4675,
+      "sha256": "2bacd4d04c78e17e9f34368352c5220e09cbabc45d080d3cd7005097f9d4c7d5",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0169_levelmap.ipl"
+    },
+    {
+      "path": "data/maps/leveldes/levelxre.ide",
+      "size": 9897,
+      "sha256": "330612dcd0250927a6931629c78d899891f7462306058637a2ea71bd2981fce2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0170_levelxre.ide"
+    },
+    {
+      "path": "data/maps/leveldes/seabed.ide",
+      "size": 12039,
+      "sha256": "5c57137733b59ec7455e821947c9fa5fb1051f69c9499a2c916ef72b77e01256",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0171_seabed.ide"
+    },
+    {
+      "path": "data/maps/leveldes/seabed.ipl",
+      "size": 23342,
+      "sha256": "4f8c7c66864c454a8546257beb54a34a1397d2d637b2c77c70cd16925ec2ab21",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0172_seabed.ipl"
+    },
+    {
+      "path": "data/maps/occlu.ipl",
+      "size": 1012,
+      "sha256": "b79d16581e954255ec06394b4c1ad6303ec6ed9eeb79a44ae51764f8d9a708c7",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0173_occlu.ipl"
+    },
+    {
+      "path": "data/maps/occluint.ipl",
+      "size": 2338,
+      "sha256": "23d5054e2f69d052c305c21b860c40cc135b4509d3b1aa84ca974716b25fefe0",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0174_occluint.ipl"
+    },
+    {
+      "path": "data/maps/occluLA.ipl",
+      "size": 35956,
+      "sha256": "92f9a47f2cf09be813f5cbb94152fad4afdad66da85d0834b5c54179391d09eb",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0175_occluLA.ipl"
+    },
+    {
+      "path": "data/maps/occlusf.ipl",
+      "size": 16114,
+      "sha256": "c547a2eab51fcaa8c100ba7d6a12cf5e32d9c547756494e2fa664589450eacc3",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0176_occlusf.ipl"
+    },
+    {
+      "path": "data/maps/occluveg.ipl",
+      "size": 17944,
+      "sha256": "d5c59492e23c14b56409ddeaa20ee95e2c57d4225829b3c94519b52b8d6d8427",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0177_occluveg.ipl"
+    },
+    {
+      "path": "data/maps/paths.ipl",
+      "size": 2658607,
+      "sha256": "1b8b896eda941aaf31391af571c52d371f5d7617cb2ccf44d148f80e464142ea",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0178_paths.ipl"
+    },
+    {
+      "path": "data/maps/paths2.ipl",
+      "size": 2292241,
+      "sha256": "70a6488bf2c39e486262c6396164c7135b3966797d978d49dcc4788d6242bb1d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0179_paths2.ipl"
+    },
+    {
+      "path": "data/maps/paths3.ipl",
+      "size": 2428066,
+      "sha256": "50a8a882a36c6a39fdbe417000e27579d0f37541df3a0d54bc306c5a70316c5a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0180_paths3.ipl"
+    },
+    {
+      "path": "data/maps/paths4.ipl",
+      "size": 253014,
+      "sha256": "9e770e5ce9724b94ca74dd9256534e233f0b37b0ff72d0001dd1cf93fe5f9f25",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0181_paths4.ipl"
+    },
+    {
+      "path": "data/maps/paths5.ipl",
+      "size": 457678,
+      "sha256": "67fc1be4e28dd4837d7d3f369e0d8b1ceae67f1e507959fd2c38cbce4e15949c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0182_paths5.ipl"
+    },
+    {
+      "path": "data/maps/SF/SFe.ide",
+      "size": 16224,
+      "sha256": "96fe8a76d0da486a739ec3f20c58ceda11cd20777eed200b8a10df7bb5f34528",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0183_SFe.ide"
+    },
+    {
+      "path": "data/maps/SF/SFe.ipl",
+      "size": 26707,
+      "sha256": "0b8bb34c554b247c8aed8e309b710be27bcee66ca029323215ed6efe10eedd1c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0184_SFe.ipl"
+    },
+    {
+      "path": "data/maps/SF/SFn.ide",
+      "size": 11219,
+      "sha256": "e54fe3b0043d8265c8c4d130c0d9fcf16ada6f02a1d5063e82097b6e042fbe55",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0185_SFn.ide"
+    },
+    {
+      "path": "data/maps/SF/SFn.ipl",
+      "size": 26201,
+      "sha256": "cc169fe857e1da974d3605ba112452d7de0832455582e317d75ff8619fd4f73a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0186_SFn.ipl"
+    },
+    {
+      "path": "data/maps/SF/SFs.ide",
+      "size": 18948,
+      "sha256": "5a7a642e48f68018626aac64aa47627fd4ae75d7c535a2bb86449e78c6565e53",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0187_SFs.ide"
+    },
+    {
+      "path": "data/maps/SF/SFs.ipl",
+      "size": 37969,
+      "sha256": "c0e6be2722cde673af3e20d827fd16d145d0a6e21fac80644aef01c2610357f3",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0188_SFs.ipl"
+    },
+    {
+      "path": "data/maps/SF/SFSe.ide",
+      "size": 30227,
+      "sha256": "9dcb6531a47753c918eefc009a741339b22dc47d2aec9f965aab04f9fa4a9d34",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0189_SFSe.ide"
+    },
+    {
+      "path": "data/maps/SF/SFSe.ipl",
+      "size": 53359,
+      "sha256": "a04ff8e238acd0de906d903225741b779a73ce8206a13ff034fcdfa2a768ebd5",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0190_SFSe.ipl"
+    },
+    {
+      "path": "data/maps/SF/SFw.ide",
+      "size": 16473,
+      "sha256": "9b2cea3761c5f95326d77c8989cf0f14f0755c483f667819e01e32f7733b0d0e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0191_SFw.ide"
+    },
+    {
+      "path": "data/maps/SF/SFw.ipl",
+      "size": 29247,
+      "sha256": "b9da860c8d35d2326c2f6fdaf4bc49f16f5b2844256ba3b0d0541bdfacce8e69",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0192_SFw.ipl"
+    },
+    {
+      "path": "data/maps/SF/SFxref.ide",
+      "size": 4631,
+      "sha256": "efdbdbfff67a9b8a71d4b8b250505911966708e15a3627fa8550a7063085de00",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0193_SFxref.ide"
+    },
+    {
+      "path": "data/maps/tunnels.ipl",
+      "size": 3230,
+      "sha256": "62479143348a7fb579ebd8d45271afe07aed7b639a90c4933036f12d90853dfc",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0194_tunnels.ipl"
+    },
+    {
+      "path": "data/maps/vegas/vegasE.ide",
+      "size": 35542,
+      "sha256": "6c0d3f2377478267dbed12a1c18c56b9a8a249371bfe923d01df6a7ed4850d85",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0195_vegasE.ide"
+    },
+    {
+      "path": "data/maps/vegas/vegasE.ipl",
+      "size": 61084,
+      "sha256": "09b34e42e353b20a3ebf39d1c305a00d5de5fb7cb532da92e7d7cd122f189c47",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0196_vegasE.ipl"
+    },
+    {
+      "path": "data/maps/vegas/VegasN.ide",
+      "size": 23715,
+      "sha256": "394aa4049796756c6773075f5954b9c93ab6963f05c29afd781d556638c6f53a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0197_VegasN.ide"
+    },
+    {
+      "path": "data/maps/vegas/vegasN.ipl",
+      "size": 36651,
+      "sha256": "a2a67b14a3ccab29c9ca4cc2a579b286ff7c1364b8448bc910e4ed6d1bbde4a7",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0198_vegasN.ipl"
+    },
+    {
+      "path": "data/maps/vegas/VegasS.ide",
+      "size": 18656,
+      "sha256": "5a10346606025e6793e670ad3b5ff0f4e96f59961951c80a27462cc704823ad9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0199_VegasS.ide"
+    },
+    {
+      "path": "data/maps/vegas/vegasS.ipl",
+      "size": 30343,
+      "sha256": "8608f4bcc70927fc50928a3189a9f4d96320f85db052c7e15f6fea6d40f8cec4",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0200_vegasS.ipl"
+    },
+    {
+      "path": "data/maps/vegas/VegasW.ide",
+      "size": 25456,
+      "sha256": "6499b130002d706e7808c63d7570b35030d4af89d211c43e5dc1ee1b9c9ea238",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0201_VegasW.ide"
+    },
+    {
+      "path": "data/maps/vegas/vegasW.ipl",
+      "size": 49867,
+      "sha256": "8772cd91905a1374886376d7f0a508c666fd8b91478c5f3afc87673ae4e78abc",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0202_vegasW.ipl"
+    },
+    {
+      "path": "data/maps/vegas/vegaxref.ide",
+      "size": 5751,
+      "sha256": "b52b2622a39a25f62b25960e69e30a96ac43f2e76a2a428aa9d49ee51eca93ed",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0203_vegaxref.ide"
+    },
+    {
+      "path": "data/maps/vegas/vegaxref.ipl",
+      "size": 3661,
+      "sha256": "45a15259f02a25fcbd3a575ae2a0846a688aafc5bda2c525fa59626e1006557e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0204_vegaxref.ipl"
+    },
+    {
+      "path": "data/maps/veh_mods/veh_mods.ide",
+      "size": 7323,
+      "sha256": "0338813d49e3c1d92d7f660357d0ab6a6778e65a2e05b0c9cb1f99ffd29c3edc",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0205_veh_mods.ide"
+    },
+    {
+      "path": "data/melee.dat",
+      "size": 6306,
+      "sha256": "d82430a32f31c239c38e1db8c83589307fb221fce417962993a8c63cb1d3da4b",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0206_melee.dat"
+    },
+    {
+      "path": "data/object.dat",
+      "size": 126118,
+      "sha256": "c963c980d90891cbb4ab81a6a8daa294a5813cba46fae4b1302951c32ca472d8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0207_object.dat"
+    },
+    {
+      "path": "data/paths/carrec.img",
+      "size": 2357248,
+      "sha256": "207d3d1cbcf07744dd6b3110d977d3838e53970d785e465dcada3dee5e08c522",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0208_carrec.img"
+    },
+    {
+      "path": "data/paths/ROADBLOX.DAT",
+      "size": 1304,
+      "sha256": "2da412adc28eefd4b406df53e0ab2693eb564d8dfeb73f31ca771022280342ef",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0209_ROADBLOX.DAT"
+    },
+    {
+      "path": "data/paths/tracks.dat",
+      "size": 25474,
+      "sha256": "9f3509865baa1424cedce8c9185f93bf575eb1d6cb2e114f1c704f07f92d0f55",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0210_tracks.dat"
+    },
+    {
+      "path": "data/paths/tracks2.dat",
+      "size": 1892,
+      "sha256": "f30af4dd0b7948321db633d4964898961b4ae97f5c29b6ca1cdcb9b77e6f4985",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0211_tracks2.dat"
+    },
+    {
+      "path": "data/paths/tracks3.dat",
+      "size": 8328,
+      "sha256": "b8ed468ae2aa953250f5f9bcf1ff34ec7a413cfca63357a6a531f37dfb9b5767",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0212_tracks3.dat"
+    },
+    {
+      "path": "data/paths/tracks4.dat",
+      "size": 18347,
+      "sha256": "e8decea200f701498cf1414a4d6accb1dc6fdeb147ac30cd3500e0ae27cdcd69",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0213_tracks4.dat"
+    },
+    {
+      "path": "data/ped.dat",
+      "size": 1276,
+      "sha256": "fa4a2636ba772080c75d0986379a862c4c2f7cf7bf6c1550557f3557236b450e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0214_ped.dat"
+    },
+    {
+      "path": "data/pedgrp.dat",
+      "size": 5792,
+      "sha256": "157f429231421f37d44b2b4890b14ee0537f7f32a8bdf71a140340ac04770222",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0215_pedgrp.dat"
+    },
+    {
+      "path": "data/peds.ide",
+      "size": 33401,
+      "sha256": "ec16c488c40f2c563c475130eb7ef633a024ac6bc0f01e8bfb248972a241af92",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0216_peds.ide"
+    },
+    {
+      "path": "data/pedstats.dat",
+      "size": 3604,
+      "sha256": "280c12e4f8b36f6e68b68323fb3d01d853b9a91bf4497964ce5159abfd84d684",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0217_pedstats.dat"
+    },
+    {
+      "path": "data/plants.dat",
+      "size": 9887,
+      "sha256": "d989d13c540be6e8c7e381ac1785a61a99ca8dc97002ed9013a0312b5dab08a8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0218_plants.dat"
+    },
+    {
+      "path": "data/popcycle.dat",
+      "size": 127108,
+      "sha256": "7adf28ff336d652a0d85cd8c9cb37379755e7f68a00b3637ea4afc4d4184aac7",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0219_popcycle.dat"
+    },
+    {
+      "path": "data/procobj.dat",
+      "size": 10019,
+      "sha256": "b41895965d087b90aa8b11a66849002a08256a27010209b2b534e0f4438d95c5",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0220_procobj.dat"
+    },
+    {
+      "path": "data/script/mainV1.scm",
+      "size": 3169778,
+      "sha256": "c09e88e03e726a2f061bbbdf7a9ae8e8c3af0881092bd6be0c48054d0a93e60d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0221_mainV1.scm"
+    },
+    {
+      "path": "data/script/scriptv1.img",
+      "size": 561152,
+      "sha256": "d7d76957df37eb85b2df3aff1cf9ab9963a152b19e4a208cd5e49e72a457f525",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0222_scriptv1.img"
+    },
+    {
+      "path": "data/shopping.dat",
+      "size": 46875,
+      "sha256": "93e640e29049ee9985185b7aaf1b2f3d11f8540ff8791a751632d6ba90d0bd4d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0223_shopping.dat"
+    },
+    {
+      "path": "data/ShopUVs.dat",
+      "size": 30509,
+      "sha256": "4b74b27a88807e5fe2ac9ec7d21dbd1198d1f3447db2d1bc745bf7a82d487183",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0224_ShopUVs.dat"
+    },
+    {
+      "path": "data/statdisp.dat",
+      "size": 7292,
+      "sha256": "b0a95199c27656c43f3f3b0d7bb302649c7605a563634cdf81116929b89e04ab",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0225_statdisp.dat"
+    },
+    {
+      "path": "data/surface.dat",
+      "size": 576,
+      "sha256": "09cf086c44c2409f6d5f40f58d7a753f0384d227b7f8c27fec7fe5dbe56c4a90",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0226_surface.dat"
+    },
+    {
+      "path": "data/surfaud.dat",
+      "size": 6530,
+      "sha256": "5a25dfb38743e42b46f7979941f9fa8a1201788e91f991975dfed997aa4db605",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0227_surfaud.dat"
+    },
+    {
+      "path": "data/surfinfo.dat",
+      "size": 28106,
+      "sha256": "431b95d4dcb20ce5258f7d939902c56d50fb4ee68b30ed7a044919c666291b55",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0228_surfinfo.dat"
+    },
+    {
+      "path": "data/timecyc.aaa",
+      "size": 38417,
+      "sha256": "986a3ff5b793b2065d03365e1d6896034d7642e5ed432eef3cf7579c29b816a8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0229_timecyc.aaa"
+    },
+    {
+      "path": "data/timecyc.dat",
+      "size": 40114,
+      "sha256": "a19bbfa3cf838e0d009ee981913c790ac45963b0e48bcbe630e8244d23c0f94a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0230_timecyc.dat"
+    },
+    {
+      "path": "data/TouchDefaultPhone3x2.cfg",
+      "size": 10912,
+      "sha256": "59704c4caa1fe09942708ac9ae1e35c72446664e3e817c602b79ae3ca754b8df",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0231_TouchDefaultPhone3x2.cfg"
+    },
+    {
+      "path": "data/TouchDefaultPhoneWidescreen.cfg",
+      "size": 10924,
+      "sha256": "8b5f1208d4a178c631588797d370dda8a43095d09360987cf5b5d90b4d324f03",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0232_TouchDefaultPhoneWidescreen.cfg"
+    },
+    {
+      "path": "data/TouchDefaultTablet4x3.cfg",
+      "size": 10926,
+      "sha256": "1e3fd9c4bd4ea8093e8fae76243a1abf32c694be481139c32e133666c90acb29",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0233_TouchDefaultTablet4x3.cfg"
+    },
+    {
+      "path": "data/TouchDefaultTabletWidescreen.cfg",
+      "size": 10923,
+      "sha256": "c728569e368244dc777764cfcc689aeff81fdbd2b1e1d2527f9ec49ee8d051bf",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0234_TouchDefaultTabletWidescreen.cfg"
+    },
+    {
+      "path": "data/txdcut.ide",
+      "size": 478,
+      "sha256": "68299b02ec1f00da7a93a400742c9f8edf3b776cf339431228af969f95249055",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0235_txdcut.ide"
+    },
+    {
+      "path": "data/vehicles.ide",
+      "size": 21093,
+      "sha256": "2d70455cda1ed89da9cc1a995ccb2539899b84360a2411c887d88617365ead37",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0236_vehicles.ide"
+    },
+    {
+      "path": "data/water.dat",
+      "size": 70099,
+      "sha256": "1562bc86766ce595d7513f3ca3ae3fc4147b574c8c4e703fe6a76678507969bf",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0237_water.dat"
+    },
+    {
+      "path": "data/water1.dat",
+      "size": 60063,
+      "sha256": "c43d750c3a9b1d645235f0c987fac3b1f2fa20aafd78449e831f2aea36de5f68",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0238_water1.dat"
+    },
+    {
+      "path": "data/weapon.dat",
+      "size": 11602,
+      "sha256": "3af1d40aa8efa67223a8160fadb0749dc9e920dbc94579c55f9f1826a47b27ce",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0239_weapon.dat"
+    },
+    {
+      "path": "fonts/arial_bold.ttf",
+      "size": 352224,
+      "sha256": "df70597f0bdf49da3af270138f8a34396e4f5618c671a1db3480e626f38aaece",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0240_arial_bold.ttf"
+    },
+    {
+      "path": "fonts/arial.ttf",
+      "size": 367112,
+      "sha256": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0241_arial.ttf"
+    },
+    {
+      "path": "fonts/arial.ttf1",
+      "size": 367112,
+      "sha256": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0242_arial.ttf1"
+    },
+    {
+      "path": "fonts/arial.ttf2",
+      "size": 367112,
+      "sha256": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0243_arial.ttf2"
+    },
+    {
+      "path": "fonts/georgia.ttf",
+      "size": 219712,
+      "sha256": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0244_georgia.ttf"
+    },
+    {
+      "path": "fonts/gtaweap3.ttf",
+      "size": 104004,
+      "sha256": "b7d7a38d4f6b729e961984eaec1248c5bdcf925d3d869a7e944e246e777a5271",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0245_gtaweap3.ttf"
+    },
+    {
+      "path": "fonts/impact.ttf",
+      "size": 206784,
+      "sha256": "d8bbdb72e3f930157824b2e59677d3a912d4512c14a948e6656a2e3fb0c935ad",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0246_impact.ttf"
+    },
+    {
+      "path": "fonts/palatino_linotype.ttf",
+      "size": 489884,
+      "sha256": "80d79cb49ca8562bb8cd230b0787177434fa2840cff732c7f047453081afa730",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0247_palatino_linotype.ttf"
+    },
+    {
+      "path": "fonts/quartz_ms.ttf",
+      "size": 51032,
+      "sha256": "6ac1992993774705ff4983bd306c8d5f9ca3168ad997226abdfb07c3e23de6ea",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0248_quartz_ms.ttf"
+    },
+    {
+      "path": "fonts/sampaux3.ttf",
+      "size": 7376,
+      "sha256": "c01e5bb15f341bdc24e3f1bc3b21ce2155d53b102eb408da23fbbdcc1f02ec34",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0249_sampaux3.ttf"
+    },
+    {
+      "path": "fonts/segoe_print.ttf",
+      "size": 172448,
+      "sha256": "4061e7eb9833327b08b56aa354455a4f5263e0e2ebd57ea1c9071a96d90fad35",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0250_segoe_print.ttf"
+    },
+    {
+      "path": "fonts/segoe_script.ttf",
+      "size": 620204,
+      "sha256": "8f6328619340426b2c985f6fd305bb64d164b20b20a5b493a21533761bd5d631",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0251_segoe_script.ttf"
+    },
+    {
+      "path": "fonts/tahoma.ttf",
+      "size": 939280,
+      "sha256": "b890858df485549d20fcb0a2c519dffe9c5c155d16b55e0b9252d6e66db555e5",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0252_tahoma.ttf"
+    },
+    {
+      "path": "fonts/thai.ttf",
+      "size": 47412,
+      "sha256": "1208d84963bbfbd74e379bc6ed22b79bdfd2372c2833ed88e1c5c69297b51b69",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0253_thai.ttf"
+    },
+    {
+      "path": "fonts/thai.ttf1",
+      "size": 47480,
+      "sha256": "0be544f347b3ab6382bdc2b555a783727a4858a3dc140670406924670967d916",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0254_thai.ttf1"
+    },
+    {
+      "path": "fonts/thai.ttf2",
+      "size": 47412,
+      "sha256": "1208d84963bbfbd74e379bc6ed22b79bdfd2372c2833ed88e1c5c69297b51b69",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0255_thai.ttf2"
+    },
+    {
+      "path": "fonts/webdings.ttf",
+      "size": 120560,
+      "sha256": "67461fabd8329d0d8ad62689cac642b34fac81c754ff9077ad211160ec62282d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0256_webdings.ttf"
+    },
+    {
+      "path": "fonts/wingding.ttf",
+      "size": 82180,
+      "sha256": "9bcd6064e3b52fa30a347edd6e82506e2ec8b1602930b423c629a82c10468a5b",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0257_wingding.ttf"
+    },
+    {
+      "path": "gta_sa.set",
+      "size": 167,
+      "sha256": "20c9f1ac4e99c72fb592738ec0fceeb2cc70e0a94201f9c9c6dc62e20106d0ed",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0258_gta_sa.set"
+    },
+    {
+      "path": "models/coll/peds.col",
+      "size": 21477,
+      "sha256": "d6faa88b9227e6f6fe286f69cfd8d7348229bda267b21125b7daea4d3dd23d10",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0259_peds.col"
+    },
+    {
+      "path": "models/coll/vehicles.col",
+      "size": 1096,
+      "sha256": "4b6fa3aacf7d8be7aabf2e7048b5d7bd9bc89991b13f4f3d7334047a4f5359cf",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0260_vehicles.col"
+    },
+    {
+      "path": "models/coll/weapons.col",
+      "size": 560,
+      "sha256": "389a5656e0496486e1c546e1e8ffd5399c1563c717f8238dcfdee3b6756903e6",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0261_weapons.col"
+    },
+    {
+      "path": "models/effects.fxp",
+      "size": 616708,
+      "sha256": "95c1915d39fd8df2292f6ec78b9476d4b3f86a65af5c0c0d222b6534adf44679",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0262_effects.fxp"
+    },
+    {
+      "path": "models/MINFO.BIN",
+      "size": 41100,
+      "sha256": "ea3458282f3869b9492ee4dbedb597036cb7b4811479a65714e5a85b46675514",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0263_MINFO.BIN"
+    },
+    {
+      "path": "Optimize_Fps.img",
+      "size": 3011,
+      "sha256": "2abbb3b413146d1de9d287de0be1a9c4731e44727958e79c8816a23205740dac",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0264_Optimize_Fps.img"
+    },
+    {
+      "path": "Optimize_Lag.img",
+      "size": 773,
+      "sha256": "63760264ceabbc054a4aa225f11795194ea0ca2f08770b8825f87258f7427e77",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0265_Optimize_Lag.img"
+    },
+    {
+      "path": "patch_lag_berat_by_angga_na.img",
+      "size": 773,
+      "sha256": "63760264ceabbc054a4aa225f11795194ea0ca2f08770b8825f87258f7427e77",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0266_patch_lag_berat_by_angga_na.img"
+    },
+    {
+      "path": "patch_lag_ringan_bangrudi.img",
+      "size": 773,
+      "sha256": "63760264ceabbc054a4aa225f11795194ea0ca2f08770b8825f87258f7427e77",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0267_patch_lag_ringan_bangrudi.img"
+    },
+    {
+      "path": "patch_lag_ringan_by_anggana.img",
+      "size": 773,
+      "sha256": "63760264ceabbc054a4aa225f11795194ea0ca2f08770b8825f87258f7427e77",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0268_patch_lag_ringan_by_anggana.img"
+    },
+    {
+      "path": "patch_medium.img",
+      "size": 773,
+      "sha256": "63760264ceabbc054a4aa225f11795194ea0ca2f08770b8825f87258f7427e77",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0269_patch_medium.img"
+    },
+    {
+      "path": "README_BYO_GAME_FILES.txt",
+      "size": 1074,
+      "sha256": "9e418eafdfebe9e4bf8f397ae0986d626fb54a86e07b4536a49becc4d786fbb5",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0270_README_BYO_GAME_FILES.txt"
+    },
+    {
+      "path": "SAMP/favorites.json",
+      "size": 185,
+      "sha256": "23b67b37833bdbfa937701870940c7a8eb79bf68647e340e13190920e7e98dfd",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0271_favorites.json"
+    },
+    {
+      "path": "SAMP/fonts/arial_bold.ttf",
+      "size": 77700,
+      "sha256": "9d582a66753f5a2af5d0454650d13960a83524256542d0b9f79ceb7ba32709f9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0272_arial_bold.ttf"
+    },
+    {
+      "path": "SAMP/fonts/arial.ttf",
+      "size": 367112,
+      "sha256": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0273_arial.ttf"
+    },
+    {
+      "path": "SAMP/fonts/arial.ttf1",
+      "size": 367112,
+      "sha256": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0274_arial.ttf1"
+    },
+    {
+      "path": "SAMP/fonts/arial.ttf2",
+      "size": 367112,
+      "sha256": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0275_arial.ttf2"
+    },
+    {
+      "path": "SAMP/fonts/georgia.ttf",
+      "size": 219712,
+      "sha256": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0276_georgia.ttf"
+    },
+    {
+      "path": "SAMP/fonts/gtaweap3.ttf",
+      "size": 104004,
+      "sha256": "b7d7a38d4f6b729e961984eaec1248c5bdcf925d3d869a7e944e246e777a5271",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0277_gtaweap3.ttf"
+    },
+    {
+      "path": "SAMP/fonts/impact.ttf",
+      "size": 206784,
+      "sha256": "d8bbdb72e3f930157824b2e59677d3a912d4512c14a948e6656a2e3fb0c935ad",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0278_impact.ttf"
+    },
+    {
+      "path": "SAMP/fonts/palatino_linotype.ttf",
+      "size": 489884,
+      "sha256": "80d79cb49ca8562bb8cd230b0787177434fa2840cff732c7f047453081afa730",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0279_palatino_linotype.ttf"
+    },
+    {
+      "path": "SAMP/fonts/quartz_ms.ttf",
+      "size": 51032,
+      "sha256": "6ac1992993774705ff4983bd306c8d5f9ca3168ad997226abdfb07c3e23de6ea",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0280_quartz_ms.ttf"
+    },
+    {
+      "path": "SAMP/fonts/sampaux3.ttf",
+      "size": 7376,
+      "sha256": "c01e5bb15f341bdc24e3f1bc3b21ce2155d53b102eb408da23fbbdcc1f02ec34",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0281_sampaux3.ttf"
+    },
+    {
+      "path": "SAMP/fonts/segoe_print.ttf",
+      "size": 172448,
+      "sha256": "4061e7eb9833327b08b56aa354455a4f5263e0e2ebd57ea1c9071a96d90fad35",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0282_segoe_print.ttf"
+    },
+    {
+      "path": "SAMP/fonts/segoe_script.ttf",
+      "size": 620204,
+      "sha256": "8f6328619340426b2c985f6fd305bb64d164b20b20a5b493a21533761bd5d631",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0283_segoe_script.ttf"
+    },
+    {
+      "path": "SAMP/fonts/tahoma.ttf",
+      "size": 939280,
+      "sha256": "b890858df485549d20fcb0a2c519dffe9c5c155d16b55e0b9252d6e66db555e5",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0284_tahoma.ttf"
+    },
+    {
+      "path": "SAMP/fonts/thai.ttf",
+      "size": 47412,
+      "sha256": "1208d84963bbfbd74e379bc6ed22b79bdfd2372c2833ed88e1c5c69297b51b69",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0285_thai.ttf"
+    },
+    {
+      "path": "SAMP/fonts/thai.ttf1",
+      "size": 47480,
+      "sha256": "0be544f347b3ab6382bdc2b555a783727a4858a3dc140670406924670967d916",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0286_thai.ttf1"
+    },
+    {
+      "path": "SAMP/fonts/thai.ttf2",
+      "size": 47412,
+      "sha256": "1208d84963bbfbd74e379bc6ed22b79bdfd2372c2833ed88e1c5c69297b51b69",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0287_thai.ttf2"
+    },
+    {
+      "path": "SAMP/fonts/webdings.ttf",
+      "size": 120560,
+      "sha256": "67461fabd8329d0d8ad62689cac642b34fac81c754ff9077ad211160ec62282d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0288_webdings.ttf"
+    },
+    {
+      "path": "SAMP/fonts/wingding.ttf",
+      "size": 82180,
+      "sha256": "9bcd6064e3b52fa30a347edd6e82506e2ec8b1602930b423c629a82c10468a5b",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0289_wingding.ttf"
+    },
+    {
+      "path": "SAMP/gta.dat",
+      "size": 3789,
+      "sha256": "31e7c02f95b1f0adeb077a27c38497760a66eb8d77477b67fe0422b9db6da95e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0290_gta.dat"
+    },
+    {
+      "path": "SAMP/handling.cfg",
+      "size": 64532,
+      "sha256": "b6d06109441c342a000e8bec367ffac1bd949cd12690372dc01a2c025d6c0240",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0291_handling.cfg"
+    },
+    {
+      "path": "SAMP/main.scm",
+      "size": 96997,
+      "sha256": "b36890ecf1cb3255921b4ac15600ebb79cfbf2490aa23abccf17b1661c4b060b",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0292_main.scm"
+    },
+    {
+      "path": "SAMP/peds.ide",
+      "size": 36369,
+      "sha256": "ffafa3844474bae2b5b5991a773933acd42d3a44d140f34d9d13321112bb9ed8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0293_peds.ide"
+    },
+    {
+      "path": "SAMP/SAMP.ide",
+      "size": 89349,
+      "sha256": "898187aaa1374c8193ad02526c2fa6268b6a2320d70e18bfabd0c326dfcc460a",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0294_SAMP.ide"
+    },
+    {
+      "path": "SAMP/sampvoice/svconfig.ini",
+      "size": 138,
+      "sha256": "13534a95a84f2a8eb6696fa29a28a6304fa43eb9c9b423e680fa30b02b19d28f",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0295_svconfig.ini"
+    },
+    {
+      "path": "SAMP/script.img",
+      "size": 184320,
+      "sha256": "adf3b20e847316aefde6cbf47eeae2e77c8e9185e096c8ed9668e60bd2ff11a4",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0296_script.img"
+    },
+    {
+      "path": "SAMP/settings.ini",
+      "size": 166,
+      "sha256": "71a04b50989884f6d69d3b2ac862e7bf0aab639209fd033447aab0fe01e94ace",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0297_settings.ini"
+    },
+    {
+      "path": "SAMP/Text/american.gxt",
+      "size": 1339424,
+      "sha256": "5a1fa485ba052ef35308b2a6dbaf0ef8da7df91adb1b50aa38351c682d563e5d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0298_american.gxt"
+    },
+    {
+      "path": "SAMP/Text/french.gxt",
+      "size": 1459044,
+      "sha256": "7d4279145f629f8a58c6631ff2d6312b4b23e1e06fdd07429ef3007bed6f3b39",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0299_french.gxt"
+    },
+    {
+      "path": "SAMP/Text/german.gxt",
+      "size": 1497182,
+      "sha256": "4f2f5f54626f118c2aed9f320ef2c7f46cb3714447dd7a9085ef636bbee33baf",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0300_german.gxt"
+    },
+    {
+      "path": "SAMP/Text/italian.gxt",
+      "size": 1371048,
+      "sha256": "0822d1f3e702929678c1e092281df8a63bd1d2184f66e60ea78a4d76aca0de75",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0301_italian.gxt"
+    },
+    {
+      "path": "SAMP/Text/japanese.gxt",
+      "size": 643202,
+      "sha256": "181667fb4f9829caf06aaa8b44d535bb0dc8744c8794fc943ad26c310eb587d8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0302_japanese.gxt"
+    },
+    {
+      "path": "SAMP/Text/russian.gxt",
+      "size": 1421038,
+      "sha256": "6842f18393a2276daa059ce98a5df0e656396fb313304a5f7e9a52ea11542163",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0303_russian.gxt"
+    },
+    {
+      "path": "SAMP/Text/spanish.gxt",
+      "size": 1386744,
+      "sha256": "dba20c1128d5928acd6f7fab75c4849f2fe8fec5a0101f45da51781fd189a7a2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0304_spanish.gxt"
+    },
+    {
+      "path": "SAMP/timecyc.aaa",
+      "size": 38417,
+      "sha256": "986a3ff5b793b2065d03365e1d6896034d7642e5ed432eef3cf7579c29b816a8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0305_timecyc.aaa"
+    },
+    {
+      "path": "SAMP/TIMECYC.DAT",
+      "size": 40037,
+      "sha256": "0efce1a3d36aac22bf5276f65f7a8aa411ce34bdcbe5128cef4c800f82d5754b",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0306_TIMECYC.DAT"
+    },
+    {
+      "path": "SAMP/tracks2.dat",
+      "size": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0307_tracks2.dat"
+    },
+    {
+      "path": "SAMP/tracks4.dat",
+      "size": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0308_tracks4.dat"
+    },
+    {
+      "path": "SAMP/vehicles.ide",
+      "size": 21093,
+      "sha256": "2d70455cda1ed89da9cc1a995ccb2539899b84360a2411c887d88617365ead37",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0309_vehicles.ide"
+    },
+    {
+      "path": "SAMP/water12.dat",
+      "size": 169,
+      "sha256": "7889d8f2d69373439afa018db72095b39d8715e2a0caf222082cbaa50c8a9ab0",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0310_water12.dat"
+    },
+    {
+      "path": "SAMP/WEAPON.dat",
+      "size": 11585,
+      "sha256": "033b3db45a00464fd95cb28870c97b45b0712f0ac53f3e8c586c88aaa0a420f8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0311_WEAPON.dat"
+    },
+    {
+      "path": "stream.ini",
+      "size": 199,
+      "sha256": "783efdd2dc2b27e0cf3bee1e1e98b0a15df6399f9b08f875eb9dfe262afacf91",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0312_stream.ini"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.dxt.dat",
+      "size": 48441188,
+      "sha256": "e2fb20b872d4a3d6341a48e174ab368f8c1858e441dc42040541055acaf5ad74",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0313_gta_int.dxt.dat"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.dxt.tmb",
+      "size": 141674,
+      "sha256": "250363bacf7f3eb14746c897c5793a08662dd08395f224f0cf2b69f11a584da3",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0314_gta_int.dxt.tmb"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.dxt.toc",
+      "size": 10168,
+      "sha256": "33ef48f0a26bb59b2d4ee5ff9be0473a62c8e527ab48e2903671cc5042ad5d43",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0315_gta_int.dxt.toc"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.etc.dat",
+      "size": 48441188,
+      "sha256": "e2fb20b872d4a3d6341a48e174ab368f8c1858e441dc42040541055acaf5ad74",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0316_gta_int.etc.dat"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.etc.tmb",
+      "size": 141674,
+      "sha256": "250363bacf7f3eb14746c897c5793a08662dd08395f224f0cf2b69f11a584da3",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0317_gta_int.etc.tmb"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.etc.toc",
+      "size": 10168,
+      "sha256": "33ef48f0a26bb59b2d4ee5ff9be0473a62c8e527ab48e2903671cc5042ad5d43",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0318_gta_int.etc.toc"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.pvr.dat",
+      "size": 48441188,
+      "sha256": "e2fb20b872d4a3d6341a48e174ab368f8c1858e441dc42040541055acaf5ad74",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0319_gta_int.pvr.dat"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.pvr.tmb",
+      "size": 141674,
+      "sha256": "250363bacf7f3eb14746c897c5793a08662dd08395f224f0cf2b69f11a584da3",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0320_gta_int.pvr.tmb"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.pvr.toc",
+      "size": 10168,
+      "sha256": "33ef48f0a26bb59b2d4ee5ff9be0473a62c8e527ab48e2903671cc5042ad5d43",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0321_gta_int.pvr.toc"
+    },
+    {
+      "path": "texdb/gta_int/gta_int.txt",
+      "size": 159541,
+      "sha256": "b1a29772a053624a9e2d4a1b3dfaee038919c740b9731ab26e82d67cc036b8dc",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0322_gta_int.txt"
+    },
+    {
+      "path": "texdb/gta_int.img",
+      "size": 44836864,
+      "sha256": "8734b103d0b3004042f36902d15246af53c59a7c42773f1a44fc7cc21d21c5cf",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0323_gta_int.img"
+    },
+    {
+      "path": "texdb/gta3/gta3.dxt.dat",
+      "size": 185311596,
+      "sha256": "79e0566462661e4885d5f47ac46fd06ddc6d345e7a5fe442c1aed2f4341132b0",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0324_gta3.dxt.dat"
+    },
+    {
+      "path": "texdb/gta3/gta3.dxt.tmb",
+      "size": 525340,
+      "sha256": "3d72758835ee48e2eb3ca5daed2182c51875c34fee6f565ccb28960ba6026703",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0325_gta3.dxt.tmb"
+    },
+    {
+      "path": "texdb/gta3/gta3.dxt.toc",
+      "size": 49784,
+      "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0326_gta3.dxt.toc"
+    },
+    {
+      "path": "texdb/gta3/gta3.etc.dat",
+      "size": 185311596,
+      "sha256": "79e0566462661e4885d5f47ac46fd06ddc6d345e7a5fe442c1aed2f4341132b0",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0327_gta3.etc.dat"
+    },
+    {
+      "path": "texdb/gta3/gta3.etc.tmb",
+      "size": 525340,
+      "sha256": "3d72758835ee48e2eb3ca5daed2182c51875c34fee6f565ccb28960ba6026703",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0328_gta3.etc.tmb"
+    },
+    {
+      "path": "texdb/gta3/gta3.etc.toc",
+      "size": 49784,
+      "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0329_gta3.etc.toc"
+    },
+    {
+      "path": "texdb/gta3/gta3.pvr.dat",
+      "size": 185311596,
+      "sha256": "79e0566462661e4885d5f47ac46fd06ddc6d345e7a5fe442c1aed2f4341132b0",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0330_gta3.pvr.dat"
+    },
+    {
+      "path": "texdb/gta3/gta3.pvr.tmb",
+      "size": 525340,
+      "sha256": "3d72758835ee48e2eb3ca5daed2182c51875c34fee6f565ccb28960ba6026703",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0331_gta3.pvr.tmb"
+    },
+    {
+      "path": "texdb/gta3/gta3.pvr.toc",
+      "size": 49784,
+      "sha256": "9ad37202e0b1e561a1d55043f5f63b5a3583ec8c10da6bcc040eecdd01464e22",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0332_gta3.pvr.toc"
+    },
+    {
+      "path": "texdb/gta3/gta3.txt",
+      "size": 792665,
+      "sha256": "7927cde446ee153468c649ea590031aefca5332b80474ad4dc9b3cda978b6ace",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0333_gta3.txt"
+    },
+    {
+      "path": "texdb/gta3.img",
+      "size": 283521024,
+      "sha256": "103902ea06b479b146d54255e7a8f949b162d790f3de81c67f6c67ea07f34a3f",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0334_gta3.img"
+    },
+    {
+      "path": "texdb/menu/menu.dxt.dat",
+      "size": 6472908,
+      "sha256": "99a042f54465c00c780c8f5a7dafdadea6b4c773762c99d551a46b96dfa90af9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0335_menu.dxt.dat"
+    },
+    {
+      "path": "texdb/menu/menu.dxt.tmb",
+      "size": 992,
+      "sha256": "96599055d1d930276628d6d1bc9822e2b2cc1db0970fa7e36d2fcd9c97f18192",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0336_menu.dxt.tmb"
+    },
+    {
+      "path": "texdb/menu/menu.dxt.toc",
+      "size": 176,
+      "sha256": "57df8ad68dabf02c3b17056e9d025454a832d8c9dcece2662d2254e6f917bc08",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0337_menu.dxt.toc"
+    },
+    {
+      "path": "texdb/menu/menu.etc.dat",
+      "size": 6472908,
+      "sha256": "99a042f54465c00c780c8f5a7dafdadea6b4c773762c99d551a46b96dfa90af9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0338_menu.etc.dat"
+    },
+    {
+      "path": "texdb/menu/menu.etc.tmb",
+      "size": 992,
+      "sha256": "96599055d1d930276628d6d1bc9822e2b2cc1db0970fa7e36d2fcd9c97f18192",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0339_menu.etc.tmb"
+    },
+    {
+      "path": "texdb/menu/menu.etc.toc",
+      "size": 176,
+      "sha256": "57df8ad68dabf02c3b17056e9d025454a832d8c9dcece2662d2254e6f917bc08",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0340_menu.etc.toc"
+    },
+    {
+      "path": "texdb/menu/menu.pvr.dat",
+      "size": 6472908,
+      "sha256": "99a042f54465c00c780c8f5a7dafdadea6b4c773762c99d551a46b96dfa90af9",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0341_menu.pvr.dat"
+    },
+    {
+      "path": "texdb/menu/menu.pvr.tmb",
+      "size": 992,
+      "sha256": "96599055d1d930276628d6d1bc9822e2b2cc1db0970fa7e36d2fcd9c97f18192",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0342_menu.pvr.tmb"
+    },
+    {
+      "path": "texdb/menu/menu.pvr.toc",
+      "size": 176,
+      "sha256": "57df8ad68dabf02c3b17056e9d025454a832d8c9dcece2662d2254e6f917bc08",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0343_menu.pvr.toc"
+    },
+    {
+      "path": "texdb/menu/menu.txt",
+      "size": 3147,
+      "sha256": "f904d36986aeab21df31f9f9ee88373b67d608446e0492db061008aa8192a59f",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0344_menu.txt"
+    },
+    {
+      "path": "texdb/mobile/mobile.dxt.dat",
+      "size": 20149308,
+      "sha256": "bb9e45488adb891b9a690422c0703c35353d032f26ca0d1f13dda32fd08b4d73",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0345_mobile.dxt.dat"
+    },
+    {
+      "path": "texdb/mobile/mobile.dxt.tmb",
+      "size": 15640,
+      "sha256": "ae18b7075ba96f351fd04852a12f26bddb533522779800deb7ea8bbf9481fa24",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0346_mobile.dxt.tmb"
+    },
+    {
+      "path": "texdb/mobile/mobile.dxt.toc",
+      "size": 796,
+      "sha256": "ab99fe8bf281555e4ffe2d1fa780e2eb5a854bc02689a3b2359fe71d92119c58",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0347_mobile.dxt.toc"
+    },
+    {
+      "path": "texdb/mobile/mobile.etc.dat",
+      "size": 21301464,
+      "sha256": "0e6c03435d92bac33c947b617011c90a069fe0c9a9a0c398425835ded313d9bd",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0348_mobile.etc.dat"
+    },
+    {
+      "path": "texdb/mobile/mobile.etc.tmb",
+      "size": 15640,
+      "sha256": "ae18b7075ba96f351fd04852a12f26bddb533522779800deb7ea8bbf9481fa24",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0349_mobile.etc.tmb"
+    },
+    {
+      "path": "texdb/mobile/mobile.etc.toc",
+      "size": 796,
+      "sha256": "ef6c2bf90a48958744160def0d71b8db3ee7844a89d861997eb658d3659f3ed5",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0350_mobile.etc.toc"
+    },
+    {
+      "path": "texdb/mobile/mobile.pvr.dat",
+      "size": 21301464,
+      "sha256": "7a1b9be5a3d816b12d666e6bc321f696ece57be9539eb632a5f6c10bbf64aaa4",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0351_mobile.pvr.dat"
+    },
+    {
+      "path": "texdb/mobile/mobile.pvr.tmb",
+      "size": 15640,
+      "sha256": "ae18b7075ba96f351fd04852a12f26bddb533522779800deb7ea8bbf9481fa24",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0352_mobile.pvr.tmb"
+    },
+    {
+      "path": "texdb/mobile/mobile.pvr.toc",
+      "size": 796,
+      "sha256": "ef6c2bf90a48958744160def0d71b8db3ee7844a89d861997eb658d3659f3ed5",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0353_mobile.pvr.toc"
+    },
+    {
+      "path": "texdb/mobile/mobile.txt",
+      "size": 13156,
+      "sha256": "5d8dee292904cba83969d0884be3195aab4d832f7c07010ddc63bb3adb20f84c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0354_mobile.txt"
+    },
+    {
+      "path": "texdb/mobile/mobile.unc.tmb",
+      "size": 27800,
+      "sha256": "47eb1f2c867b8de7e8effa5b2bf428442becaac65fd489bac1bcc47c37d7ae8c",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0355_mobile.unc.tmb"
+    },
+    {
+      "path": "texdb/player/player.dxt.dat",
+      "size": 6569414,
+      "sha256": "0ef2166249ad92f3329d2818b83bb091a083614a86dfc7b51cfe786f4db521ca",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0356_player.dxt.dat"
+    },
+    {
+      "path": "texdb/player/player.dxt.tmb",
+      "size": 6940,
+      "sha256": "c5a2a096fd89c2117bbd78b23950893194d24a747228e57508249d32ee5a8a05",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0357_player.dxt.tmb"
+    },
+    {
+      "path": "texdb/player/player.dxt.toc",
+      "size": 1580,
+      "sha256": "0806e857b570f655a57507e90a862afd7f850536128d11d2a94204306ca41192",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0358_player.dxt.toc"
+    },
+    {
+      "path": "texdb/player/player.pvr.dat",
+      "size": 6569414,
+      "sha256": "0ef2166249ad92f3329d2818b83bb091a083614a86dfc7b51cfe786f4db521ca",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0359_player.pvr.dat"
+    },
+    {
+      "path": "texdb/player/player.pvr.tmb",
+      "size": 6940,
+      "sha256": "c5a2a096fd89c2117bbd78b23950893194d24a747228e57508249d32ee5a8a05",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0360_player.pvr.tmb"
+    },
+    {
+      "path": "texdb/player/player.pvr.toc",
+      "size": 1580,
+      "sha256": "0806e857b570f655a57507e90a862afd7f850536128d11d2a94204306ca41192",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0361_player.pvr.toc"
+    },
+    {
+      "path": "texdb/player/player.txt",
+      "size": 27810,
+      "sha256": "a2f4d3c7803614505c7c5d964afeda5f5e0dc180e4d62fb87a332e1238dee9af",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0362_player.txt"
+    },
+    {
+      "path": "texdb/player.img",
+      "size": 16412672,
+      "sha256": "8283bef75a863a98198ad6b1e78b082efcbc46d4b5015a69e35c78f4500149df",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0363_player.img"
+    },
+    {
+      "path": "texdb/samp/samp.dxt.dat",
+      "size": 33650836,
+      "sha256": "1c390fe965ababb26566d06d6932e0756a39358166652ae5d61db401569b8374",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0364_samp.dxt.dat"
+    },
+    {
+      "path": "texdb/samp/samp.dxt.tmb",
+      "size": 23072,
+      "sha256": "fb056e546b07ad2efbe5c5607c81d1207cff0f12038a7b3ba64fe8b8dd57e80e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0365_samp.dxt.tmb"
+    },
+    {
+      "path": "texdb/samp/samp.dxt.toc",
+      "size": 6184,
+      "sha256": "794199734d830243375babb8749c96069df0c8c62f02f96bcae98f0e6ad61be1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0366_samp.dxt.toc"
+    },
+    {
+      "path": "texdb/samp/samp.etc.dat",
+      "size": 33650836,
+      "sha256": "1c390fe965ababb26566d06d6932e0756a39358166652ae5d61db401569b8374",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0367_samp.etc.dat"
+    },
+    {
+      "path": "texdb/samp/samp.etc.tmb",
+      "size": 23072,
+      "sha256": "fb056e546b07ad2efbe5c5607c81d1207cff0f12038a7b3ba64fe8b8dd57e80e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0368_samp.etc.tmb"
+    },
+    {
+      "path": "texdb/samp/samp.etc.toc",
+      "size": 6184,
+      "sha256": "794199734d830243375babb8749c96069df0c8c62f02f96bcae98f0e6ad61be1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0369_samp.etc.toc"
+    },
+    {
+      "path": "texdb/samp/samp.pvr.dat",
+      "size": 33650836,
+      "sha256": "1c390fe965ababb26566d06d6932e0756a39358166652ae5d61db401569b8374",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0370_samp.pvr.dat"
+    },
+    {
+      "path": "texdb/samp/samp.pvr.tmb",
+      "size": 23072,
+      "sha256": "fb056e546b07ad2efbe5c5607c81d1207cff0f12038a7b3ba64fe8b8dd57e80e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0371_samp.pvr.tmb"
+    },
+    {
+      "path": "texdb/samp/samp.pvr.toc",
+      "size": 6184,
+      "sha256": "794199734d830243375babb8749c96069df0c8c62f02f96bcae98f0e6ad61be1",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0372_samp.pvr.toc"
+    },
+    {
+      "path": "texdb/samp/samp.txt",
+      "size": 91334,
+      "sha256": "19155907ba2beb01902b920472385618ac84adb4a4e3428bf36777cd68242a21",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0373_samp.txt"
+    },
+    {
+      "path": "texdb/samp.img",
+      "size": 36902912,
+      "sha256": "c9862e8d7fae6961103d09cfc3771bc8c56e7f2bcbf18e86acaa90a1aca5ecf7",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0374_samp.img"
+    },
+    {
+      "path": "texdb/SAMPCOL.img",
+      "size": 4253696,
+      "sha256": "7aa1bfcf3aba74b7af0a7314f4437e739b07d6428a9ae19793e699861af7f443",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0375_SAMPCOL.img"
+    },
+    {
+      "path": "texdb/txd/txd.dxt.dat",
+      "size": 9421332,
+      "sha256": "f0c8d1e2b4daf5309aa7664a33316bdc1076967913b5e84068e554fbfd234810",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0376_txd.dxt.dat"
+    },
+    {
+      "path": "texdb/txd/txd.dxt.tmb",
+      "size": 49520,
+      "sha256": "cde577f5e4cc181c81895e8af78f607326a9f185906ebefe3e584d6988bbc638",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0377_txd.dxt.tmb"
+    },
+    {
+      "path": "texdb/txd/txd.dxt.toc",
+      "size": 2376,
+      "sha256": "73aa3c4eb050914106ae21b315acbcc73a19ca7ed53e2afbee8579b0ffa7ca54",
+      "gpu": "dxt",
+      "required": true,
+      "asset": "f_0378_txd.dxt.toc"
+    },
+    {
+      "path": "texdb/txd/txd.etc.dat",
+      "size": 9421332,
+      "sha256": "f0c8d1e2b4daf5309aa7664a33316bdc1076967913b5e84068e554fbfd234810",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0379_txd.etc.dat"
+    },
+    {
+      "path": "texdb/txd/txd.etc.tmb",
+      "size": 49520,
+      "sha256": "cde577f5e4cc181c81895e8af78f607326a9f185906ebefe3e584d6988bbc638",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0380_txd.etc.tmb"
+    },
+    {
+      "path": "texdb/txd/txd.etc.toc",
+      "size": 2376,
+      "sha256": "73aa3c4eb050914106ae21b315acbcc73a19ca7ed53e2afbee8579b0ffa7ca54",
+      "gpu": "etc",
+      "required": true,
+      "asset": "f_0381_txd.etc.toc"
+    },
+    {
+      "path": "texdb/txd/txd.pvr.dat",
+      "size": 9421332,
+      "sha256": "f0c8d1e2b4daf5309aa7664a33316bdc1076967913b5e84068e554fbfd234810",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0382_txd.pvr.dat"
+    },
+    {
+      "path": "texdb/txd/txd.pvr.tmb",
+      "size": 49520,
+      "sha256": "6933dcba7e710d78a962c2ca518882e1e66ebc6aef3d1d1174662a0c2211a16d",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0383_txd.pvr.tmb"
+    },
+    {
+      "path": "texdb/txd/txd.pvr.toc",
+      "size": 2376,
+      "sha256": "47a468b7bc0d3617a4b24f80a470d74c7e49f43ff68c35b0ddfcd2d69fcb3efa",
+      "gpu": "pvr",
+      "required": true,
+      "asset": "f_0384_txd.pvr.toc"
+    },
+    {
+      "path": "texdb/txd/txd.txt",
+      "size": 43158,
+      "sha256": "ae6f437c88f03e7c38a5d9eeb9029aa17b1f62b32a7448975294fa48d21d60e7",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0385_txd.txt"
+    },
+    {
+      "path": "Text/american.gxt",
+      "size": 1339424,
+      "sha256": "5a1fa485ba052ef35308b2a6dbaf0ef8da7df91adb1b50aa38351c682d563e5d",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0386_american.gxt"
+    },
+    {
+      "path": "Text/french.gxt",
+      "size": 1459044,
+      "sha256": "7d4279145f629f8a58c6631ff2d6312b4b23e1e06fdd07429ef3007bed6f3b39",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0387_french.gxt"
+    },
+    {
+      "path": "Text/german.gxt",
+      "size": 1497182,
+      "sha256": "4f2f5f54626f118c2aed9f320ef2c7f46cb3714447dd7a9085ef636bbee33baf",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0388_german.gxt"
+    },
+    {
+      "path": "Text/italian.gxt",
+      "size": 1371048,
+      "sha256": "0822d1f3e702929678c1e092281df8a63bd1d2184f66e60ea78a4d76aca0de75",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0389_italian.gxt"
+    },
+    {
+      "path": "Text/japanese.gxt",
+      "size": 643202,
+      "sha256": "181667fb4f9829caf06aaa8b44d535bb0dc8744c8794fc943ad26c310eb587d8",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0390_japanese.gxt"
+    },
+    {
+      "path": "Text/russian.gxt",
+      "size": 1421038,
+      "sha256": "6842f18393a2276daa059ce98a5df0e656396fb313304a5f7e9a52ea11542163",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0391_russian.gxt"
+    },
+    {
+      "path": "Text/spanish.gxt",
+      "size": 1386744,
+      "sha256": "dba20c1128d5928acd6f7fab75c4849f2fe8fec5a0101f45da51781fd189a7a2",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0392_spanish.gxt"
+    },
+    {
+      "path": "Textures/fonts/JapaneseFont.met",
+      "size": 45171,
+      "sha256": "0d0f2923fa26d2f3f0a695373d8408ebfbfb0155208186d8d71b48efa1a52019",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0393_JapaneseFont.met"
+    },
+    {
+      "path": "Textures/fonts/RussianFont.met",
+      "size": 4279,
+      "sha256": "011071b9f188691f54505557dcdb063a18b91f2f4c06fb1149e2f451c452f206",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0394_RussianFont.met"
+    },
+    {
+      "path": "Textures/fonts/RussianFont.png",
+      "size": 38743,
+      "sha256": "125f18a883f4861787346ea02a4d84cefc4821f85962bfe7619ea90018649f8e",
+      "gpu": "all",
+      "required": true,
+      "asset": "f_0395_RussianFont.png"
+    }
+  ]
+}
