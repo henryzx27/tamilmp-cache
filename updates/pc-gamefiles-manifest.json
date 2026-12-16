@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "platform": "windows-x86",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-16T07:02:15.468Z",
+  "releaseTag": "pc-gamefiles-v1.0.0",
+  "totalSizeBytes": 1182058556,
+  "archives": [
+    {
+      "id": "pc-core",
+      "fileName": "pc-core.zip",
+      "description": "GTA:SA Engine, SA-MP 0.3.7, CEF Overlay, Anim, Data, Text & SAMP",
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/pc-gamefiles-v1.0.0/pc-core.zip",
+      "sizeBytes": 414081070,
+      "sha256": "49ad1b1eb9b732414dba497854fdc591ce8a0b6b05c796f2773ad3d000361d98",
+      "fileCount": 554
+    },
+    {
+      "id": "pc-models-main",
+      "fileName": "pc-models-main.zip",
+      "description": "GTA:SA Core Models (gta3.img, gta_int.img)",
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/pc-gamefiles-v1.0.0/pc-models-main.zip",
+      "sizeBytes": 643542592,
+      "sha256": "01d003c3d9ea9054203ec23ceb435a3c99ae54dbbec9137d1d2ee1fff61251e6",
+      "fileCount": 2
+    },
+    {
+      "id": "pc-models-extra",
+      "fileName": "pc-models-extra.zip",
+      "description": "GTA:SA Cutscenes, Player, Effects & Generic Models",
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/pc-gamefiles-v1.0.0/pc-models-extra.zip",
+      "sizeBytes": 38075051,
+      "sha256": "6e2f9ffcd0ff5935e6cbb0788d4625fb1454393f333d18edba08c0b14c91aedd",
+      "fileCount": 92
+    },
+    {
+      "id": "pc-audio-sfx",
+      "fileName": "pc-audio-sfx.zip",
+      "description": "GTA:SA Sound Effects & Audio Config",
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/pc-gamefiles-v1.0.0/pc-audio-sfx.zip",
+      "sizeBytes": 51780642,
+      "sha256": "52d833fadd74adb2a5ebbd29d0219ce6802b8a31d14504c1e2cc232e7c285bab",
+      "fileCount": 16
+    },
+    {
+      "id": "pc-audio-streams",
+      "fileName": "pc-audio-streams.zip",
+      "description": "GTA:SA Radio & Audio Streams",
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/pc-gamefiles-v1.0.0/pc-audio-streams.zip",
+      "sizeBytes": 34579201,
+      "sha256": "c1cd6802fcc81749335c5d9e4b24100f408dadd1f72d7f204ba48ccf660a4c22",
+      "fileCount": 5
+    }
+  ],
+  "runtimeLibrary": {
+    "fileName": "TRP_Runtime_Library.zip",
+    "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/pc-gamefiles-v1.0.0/TRP_Runtime_Library.zip",
+    "sizeBytes": 2946,
+    "sha256": "a8e3af1c13dfcd7c131f37ce5146bea0effa7f8e1a3173a1003c81e2fd1c928a"
+  }
+}
