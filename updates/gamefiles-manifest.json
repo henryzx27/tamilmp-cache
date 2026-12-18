@@ -3,11 +3,11 @@
   "version": "2.1.0",
   "minRequiredVersion": "2.1.0",
   "mandatory": true,
-  "generatedAt": "2026-12-18T15:08:10.957Z",
+  "generatedAt": "2026-12-18T16:16:18.123Z",
   "releaseNotes": "v2.1.0: Mandatory Aesthetic Low-Poly Vehicle Pack (193 DFFs + 304 vehicle textures + handling/carcols), Tombol Analog V5, Anti-Crash & FPS pack.",
   "baseUrl": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/",
   "totalFiles": 395,
-  "totalBytes": 1518285035,
+  "totalBytes": 1518327995,
   "preserveUserFiles": [
     "SAMP/settings.ini",
     "settings.ini",
@@ -536,7 +536,7 @@
       "sha256": "ea8caff5f36c79402336cb63ebd0410c0aecb934c5bf3606688e7b1101d09a96",
       "gpu": "all",
       "required": true,
-      "asset": "f_0065_carcols.dat"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0065_carcols.dat"
     },
     {
       "path": "data/cargrp.dat",
@@ -552,7 +552,7 @@
       "sha256": "1ec2759cad384d90313923aef1b708e9f2f71e283706e9109c0d54da0b60985b",
       "gpu": "all",
       "required": true,
-      "asset": "f_0067_carmods.dat"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0067_carmods.dat"
     },
     {
       "path": "data/clothes.dat",
@@ -784,7 +784,7 @@
       "sha256": "3cdf4c97c2af62df80074d3dba149ea88c4c63a7e0ef3e6372e7cbd099eb102a",
       "gpu": "all",
       "required": true,
-      "asset": "f_0096_handling.cfg"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0096_handling.cfg"
     },
     {
       "path": "data/info.zon",
@@ -2608,15 +2608,15 @@
       "sha256": "c5d398ed62a42a879f427f2357565dc2210a9e562eddbaef11c6324848fbffa2",
       "gpu": "dxt",
       "required": true,
-      "asset": "f_0324_gta3.dxt.dat"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0324_gta3.dxt.dat"
     },
     {
       "path": "texdb/gta3/gta3.dxt.tmb",
-      "size": 525340,
-      "sha256": "3d72758835ee48e2eb3ca5daed2182c51875c34fee6f565ccb28960ba6026703",
+      "size": 539660,
+      "sha256": "8648f2d246d21f738eb0674c93b2373e16dc709d82d79a35080f253c64338ba0",
       "gpu": "dxt",
       "required": true,
-      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.0.0/f_0325_gta3.dxt.tmb"
+      "asset": "f_0325_gta3.dxt.tmb"
     },
     {
       "path": "texdb/gta3/gta3.dxt.toc",
@@ -2624,7 +2624,7 @@
       "sha256": "c4ebeabb4dcc09ca2336adf684f7e90d58671e5be34b610c0816540a7e9a6417",
       "gpu": "dxt",
       "required": true,
-      "asset": "f_0326_gta3.dxt.toc"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0326_gta3.dxt.toc"
     },
     {
       "path": "texdb/gta3/gta3.etc.dat",
@@ -2632,15 +2632,15 @@
       "sha256": "c5d398ed62a42a879f427f2357565dc2210a9e562eddbaef11c6324848fbffa2",
       "gpu": "etc",
       "required": true,
-      "asset": "f_0327_gta3.etc.dat"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0327_gta3.etc.dat"
     },
     {
       "path": "texdb/gta3/gta3.etc.tmb",
-      "size": 525340,
-      "sha256": "3d72758835ee48e2eb3ca5daed2182c51875c34fee6f565ccb28960ba6026703",
+      "size": 539660,
+      "sha256": "8648f2d246d21f738eb0674c93b2373e16dc709d82d79a35080f253c64338ba0",
       "gpu": "etc",
       "required": true,
-      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.0.0/f_0328_gta3.etc.tmb"
+      "asset": "f_0328_gta3.etc.tmb"
     },
     {
       "path": "texdb/gta3/gta3.etc.toc",
@@ -2648,7 +2648,7 @@
       "sha256": "c4ebeabb4dcc09ca2336adf684f7e90d58671e5be34b610c0816540a7e9a6417",
       "gpu": "etc",
       "required": true,
-      "asset": "f_0329_gta3.etc.toc"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0329_gta3.etc.toc"
     },
     {
       "path": "texdb/gta3/gta3.pvr.dat",
@@ -2656,15 +2656,15 @@
       "sha256": "c5d398ed62a42a879f427f2357565dc2210a9e562eddbaef11c6324848fbffa2",
       "gpu": "pvr",
       "required": true,
-      "asset": "f_0330_gta3.pvr.dat"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0330_gta3.pvr.dat"
     },
     {
       "path": "texdb/gta3/gta3.pvr.tmb",
-      "size": 525340,
-      "sha256": "3d72758835ee48e2eb3ca5daed2182c51875c34fee6f565ccb28960ba6026703",
+      "size": 539660,
+      "sha256": "8648f2d246d21f738eb0674c93b2373e16dc709d82d79a35080f253c64338ba0",
       "gpu": "pvr",
       "required": true,
-      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.0.0/f_0331_gta3.pvr.tmb"
+      "asset": "f_0331_gta3.pvr.tmb"
     },
     {
       "path": "texdb/gta3/gta3.pvr.toc",
@@ -2672,7 +2672,7 @@
       "sha256": "c4ebeabb4dcc09ca2336adf684f7e90d58671e5be34b610c0816540a7e9a6417",
       "gpu": "pvr",
       "required": true,
-      "asset": "f_0332_gta3.pvr.toc"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0332_gta3.pvr.toc"
     },
     {
       "path": "texdb/gta3/gta3.txt",
@@ -2680,7 +2680,7 @@
       "sha256": "a16dd7fe8d5cc1f21c0290ad3d06301d13bf020d68c61624cbd36f5705b251e7",
       "gpu": "all",
       "required": true,
-      "asset": "f_0333_gta3.txt"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0333_gta3.txt"
     },
     {
       "path": "texdb/gta3.img",
@@ -2688,7 +2688,7 @@
       "sha256": "52eafd36861f35eb6e82173d9cce554c0819fb221d10392b1775cfe573fa1f77",
       "gpu": "all",
       "required": true,
-      "asset": "f_0334_gta3.img"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0334_gta3.img"
     },
     {
       "path": "texdb/menu/menu.dxt.dat",
@@ -3008,7 +3008,7 @@
       "sha256": "9d56abcffed194a0e386e8ef5eb6e4b7806ceac07c08faa88fc1437c0fc2fd9d",
       "gpu": "all",
       "required": true,
-      "asset": "f_0374_samp.img"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0374_samp.img"
     },
     {
       "path": "texdb/SAMPCOL.img",
@@ -3024,15 +3024,15 @@
       "sha256": "17de92abf0d38304d060a863e781b8facd29a5f8278d169fce9a86542e87534b",
       "gpu": "dxt",
       "required": true,
-      "asset": "f_0376_txd.dxt.dat"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0376_txd.dxt.dat"
     },
     {
       "path": "texdb/txd/txd.dxt.tmb",
       "size": 49520,
-      "sha256": "cde577f5e4cc181c81895e8af78f607326a9f185906ebefe3e584d6988bbc638",
+      "sha256": "b8eb4d8539d36a8f4debf92acef92b424b9099a4ddc0dfd86365a07a03af6deb",
       "gpu": "dxt",
       "required": true,
-      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.0.0/f_0377_txd.dxt.tmb"
+      "asset": "f_0377_txd.dxt.tmb"
     },
     {
       "path": "texdb/txd/txd.dxt.toc",
@@ -3040,7 +3040,7 @@
       "sha256": "489d492590c715607d7773446bda0e23d03cf479b862ebee19fe86a299b51552",
       "gpu": "dxt",
       "required": true,
-      "asset": "f_0378_txd.dxt.toc"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0378_txd.dxt.toc"
     },
     {
       "path": "texdb/txd/txd.etc.dat",
@@ -3048,15 +3048,15 @@
       "sha256": "17de92abf0d38304d060a863e781b8facd29a5f8278d169fce9a86542e87534b",
       "gpu": "etc",
       "required": true,
-      "asset": "f_0379_txd.etc.dat"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0379_txd.etc.dat"
     },
     {
       "path": "texdb/txd/txd.etc.tmb",
       "size": 49520,
-      "sha256": "cde577f5e4cc181c81895e8af78f607326a9f185906ebefe3e584d6988bbc638",
+      "sha256": "b8eb4d8539d36a8f4debf92acef92b424b9099a4ddc0dfd86365a07a03af6deb",
       "gpu": "etc",
       "required": true,
-      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.0.0/f_0380_txd.etc.tmb"
+      "asset": "f_0380_txd.etc.tmb"
     },
     {
       "path": "texdb/txd/txd.etc.toc",
@@ -3064,7 +3064,7 @@
       "sha256": "489d492590c715607d7773446bda0e23d03cf479b862ebee19fe86a299b51552",
       "gpu": "etc",
       "required": true,
-      "asset": "f_0381_txd.etc.toc"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0381_txd.etc.toc"
     },
     {
       "path": "texdb/txd/txd.pvr.dat",
@@ -3072,15 +3072,15 @@
       "sha256": "17de92abf0d38304d060a863e781b8facd29a5f8278d169fce9a86542e87534b",
       "gpu": "pvr",
       "required": true,
-      "asset": "f_0382_txd.pvr.dat"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0382_txd.pvr.dat"
     },
     {
       "path": "texdb/txd/txd.pvr.tmb",
       "size": 49520,
-      "sha256": "6933dcba7e710d78a962c2ca518882e1e66ebc6aef3d1d1174662a0c2211a16d",
+      "sha256": "b8eb4d8539d36a8f4debf92acef92b424b9099a4ddc0dfd86365a07a03af6deb",
       "gpu": "pvr",
       "required": true,
-      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.0.0/f_0383_txd.pvr.tmb"
+      "asset": "f_0383_txd.pvr.tmb"
     },
     {
       "path": "texdb/txd/txd.pvr.toc",
@@ -3088,7 +3088,7 @@
       "sha256": "489d492590c715607d7773446bda0e23d03cf479b862ebee19fe86a299b51552",
       "gpu": "pvr",
       "required": true,
-      "asset": "f_0384_txd.pvr.toc"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0384_txd.pvr.toc"
     },
     {
       "path": "texdb/txd/txd.txt",
@@ -3096,7 +3096,7 @@
       "sha256": "edec2c829d9fe4225963937b28094dd72c1e31fa56e95ff31d66bf72cd12dfe7",
       "gpu": "all",
       "required": true,
-      "asset": "f_0385_txd.txt"
+      "url": "https://github.com/henryzx27/tamilmp-cache/releases/download/gamefiles-v2.1.0/f_0385_txd.txt"
     },
     {
       "path": "Text/american.gxt",
